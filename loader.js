@@ -47,6 +47,7 @@
     '.fmb-yc .fmb-buy *{color:#3a2306!important;font-weight:800!important;font-size:20px!important}'
   ].join('');
 
+  function done() { document.documentElement.classList.remove('fmb-wait'); }
   function attach(c) {
     var sec = c.closest('section') || c;
     var old = document.getElementById('order');
@@ -83,8 +84,9 @@
     var n = 0;
     (function wait() {
       var c = document.querySelector(SEL);
-      if (c) { try { attach(c); } catch (e) {} }
+      if (c) { try { attach(c); } catch (e) {} done(); }
       else if (n++ < 60) setTimeout(wait, 250);
+      else done();
     })();
-  });
+  }).catch(done);
 })();

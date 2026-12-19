@@ -2,7 +2,7 @@
 (function(){
 var p=location.pathname.replace(/\/+$/,'')||'/';
 var L='/pages/echarpe-de-portage';
-if(p===L||/\/preview$/.test(p))return;
+if(p===L||/\/preview$/.test(p)){var w0=document.createElement('style');w0.textContent='html.fmb-wait,html.fmb-wait body{background:#fbeef3}html.fmb-wait body>*{visibility:hidden}html.fmb-wait body>#fmb{visibility:visible}';document.head.appendChild(w0);document.documentElement.classList.add('fmb-wait');setTimeout(function(){document.documentElement.classList.remove('fmb-wait')},10000);return}
 if(p==='/'||/^\/(collections|products|search|pages)(\/|$)/.test(p)){location.replace(L+location.search);return}
 if(!/thank/.test(p))return;
 var css=document.createElement('style');
