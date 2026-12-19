@@ -27,8 +27,8 @@
 #fmb .lead{color:var(--mute);max-width:60ch}
 #fmb button,#fmb input,#fmb select,#fmb textarea{font:inherit}
 #fmb :focus-visible{outline:3px solid var(--rose);outline-offset:2px}
-#fmb .tick{background:var(--soft);overflow:hidden;white-space:nowrap;font-weight:700;font-size:14px;color:var(--rose)}
-#fmb .tick span{display:inline-block;padding:9px 0;animation:slide 30s linear infinite}
+#fmb .tick{direction:ltr;background:var(--soft);overflow:hidden;white-space:nowrap;font-weight:700;font-size:14px;color:var(--rose)}
+#fmb .tick span{display:inline-block;padding:9px 0;animation:slide 60s linear infinite}
 @keyframes slide{to{transform:translateX(-50%)}}
 #fmb .ann{background:var(--rosebg);color:var(--on);text-align:center;padding:10px 16px;font-size:15px}
 #fmb header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -489,7 +489,7 @@ const render = lang => {
   document.querySelectorAll('[data-t]').forEach(e => e.innerHTML = L[e.dataset.t]);
   document.querySelectorAll('[data-ph]').forEach(e => e.placeholder = L[e.dataset.ph]);
   $('lang').textContent = L.lang;
-  $('tick').textContent = Array(8).fill(L.tick).join('');
+  $('tick').textContent = Array(16).fill(L.tick).join('');
   for (const id of ['waTop','waFoot','waBand','waFab']) $(id).href = waLink(L.waq);
   $('chips').innerHTML = L.chips.map(c => '<span>' + c + '</span>').join('');
   $('cards').innerHTML = L.cards.map(c => '<div><b>' + c[0] + '</b><p>' + c[1] + '</p></div>').join('');
