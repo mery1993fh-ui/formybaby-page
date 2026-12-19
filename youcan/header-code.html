@@ -1,0 +1,25 @@
+<script>
+(function(){
+var p=location.pathname.replace(/\/+$/,'')||'/';
+var L='/pages/echarpe-de-portage';
+if(p===L||/\/preview$/.test(p))return;
+if(p==='/'||/^\/(collections|products|search|pages)(\/|$)/.test(p)){location.replace(L+location.search);return}
+if(!/thank/.test(p))return;
+var css=document.createElement('style');
+css.textContent='#fmb-ty{position:fixed;inset:0;z-index:2147483647;background:#fbeef3;display:flex;align-items:center;justify-content:center;padding:20px;font-family:Cairo,Tahoma,Arial,sans-serif;direction:rtl;text-align:center;overflow:auto}#fmb-ty .b{background:#fff;border-radius:24px;padding:30px 22px;max-width:440px;width:100%;box-shadow:0 10px 30px rgba(178,58,107,.15)}#fmb-ty img{width:96px;margin:0 auto 10px;display:block}#fmb-ty h1{color:#b23a6b;font-size:26px;margin:0 0 12px;font-weight:800}#fmb-ty p{color:#2b1a24;font-size:17px;line-height:1.7;margin:0 0 6px}#fmb-ty a{display:block;margin-top:14px;padding:14px;border-radius:14px;font-weight:800;text-decoration:none;font-size:17px}#fmb-ty .g{background:#1f9d55;color:#fff}#fmb-ty .r{background:#fff;color:#b23a6b;border:1.5px solid #b23a6b}';
+document.head.appendChild(css);
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function show(){
+if(document.getElementById('fmb-ty'))return;
+var d=el('div');d.id='fmb-ty';var b=el('div','b');
+var i=el('img');i.src='https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/logo.png';i.alt='For MyBaby';b.appendChild(i);
+b.appendChild(el('h1','','شكراً على الطلبية ديالك 💛'));
+b.appendChild(el('p','','الطلبية ديالك توصلات ✅'));
+b.appendChild(el('p','','الدفع عند الاستلام 💵'));
+var w=el('a','g','عندك سؤال؟ كلمينا فالواتساب');w.href='https://wa.me/212694837572';b.appendChild(w);
+var r=el('a','r','رجوع للصفحة');r.href=L;b.appendChild(r);
+d.appendChild(b);document.body.appendChild(d);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+})();
+</script>
