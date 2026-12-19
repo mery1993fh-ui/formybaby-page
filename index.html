@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Écharpe de portage For MyBaby</title>
+<meta name="claude:search" content="Page produit d'une boutique en ligne pour une écharpe de portage bébé grise, en arabe avec une version française. On voit des photos et des vidéos de l'écharpe portée, ses avantages, un carrousel de photos avec textes, un prix promo livraison à domicile incluse, un formulaire de commande avec paiement à la livraison qui envoie la commande sur WhatsApp, un tutoriel vidéo, les positions de portage, une FAQ et un bouton WhatsApp flottant. Style doux rose et blanc, comme une landing page e-commerce.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#1c1018);
+--soft:light-dark(#fbeef3,#2a1723);
+--ink:light-dark(#2b1a24,#f6e9ef);
+--mute:light-dark(#76606c,#c4aab8);
+--rose:light-dark(#b23a6b,#f09ac0);
+--rosebg:light-dark(#b23a6b,#7d2a4e);
+--on:#ffffff;
+--line:light-dark(#efd9e2,#3e2433);
+--wa:#1f9d55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tick span{animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:clamp(28px,4vw,42px)}h3{font-size:22px}
+p{margin:0 0 1em}
+a{color:inherit}
+img,video{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(40px,6vw,80px)}
+.lead{color:var(--mute);max-width:60ch}
+button,input,select,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+
+.tick{background:var(--soft);overflow:hidden;white-space:nowrap;font-weight:700;font-size:14px;color:var(--rose)}
+.tick span{display:inline-block;padding:9px 0;animation:slide 30s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+.ann{background:var(--rosebg);color:var(--on);text-align:center;padding:10px 16px;font-size:15px}
+
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.logo img{height:54px;width:auto}
+nav{display:flex;gap:22px;font-weight:700}
+nav a{text-decoration:none}
+.ico{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);text-decoration:none;color:var(--wa)}
+@media(max-width:760px){nav{display:none}}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;padding-top:24px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.gal{position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:22px;scrollbar-width:none;background:var(--soft)}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;position:relative;scroll-snap-align:center;overflow:hidden}
+.slide img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.slide .tag{position:absolute;top:16px;inset-inline-start:16px;background:var(--rosebg);color:#fff;font-weight:800;font-size:15px;padding:6px 16px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.slide .cap{position:absolute;inset:auto 0 0 0;padding:90px 20px 22px;background:linear-gradient(rgba(60,10,35,0),rgba(60,10,35,.88));color:#fff}
+.slide .cap b{display:block;font-size:clamp(24px,6.5vw,36px);line-height:1.2;font-weight:800;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+.slide .cap i{font-style:normal;display:inline-block;margin-top:10px;background:#ffd84d;color:#2b1a24;font-weight:800;font-size:17px;padding:5px 14px;border-radius:10px;transform:rotate(-2deg)}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#2b1a24;font-size:22px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.arrow.l{left:10px}.arrow.r{right:10px}
+.thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:4px}
+.thumbs button{flex:0 0 64px;height:64px;border-radius:12px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:none}
+.thumbs button[aria-current=true]{border-color:var(--rose)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+
+.price{display:flex;align-items:baseline;gap:12px;margin:6px 0 14px;flex-wrap:wrap}
+.price strong{font-size:32px;color:var(--rose);font-weight:800}
+.price s{color:var(--mute);font-size:19px}
+.save{background:var(--rosebg);color:var(--on);border-radius:99px;padding:3px 12px;font-weight:800;font-size:14px}
+.promo{margin:-6px 0 14px;font-weight:800;color:var(--wa)}
+html[lang=ar] body{font-family:Cairo,Nunito,system-ui,sans-serif}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] .fig strong{font-family:Cairo,system-ui,sans-serif;font-weight:800;line-height:1.25}
+.slides,.thumbs{direction:ltr}
+#price,#old,#save,#total span,.fig strong,#total{unicode-bidi:isolate}
+#price,#old,#save,.fig strong{direction:ltr}
+.lang{min-height:44px;padding:0 14px;border-radius:99px;border:1.5px solid var(--rose);background:var(--bg);color:var(--rose);font-weight:800;cursor:pointer;font-family:Cairo,Nunito,sans-serif}
+.try{display:inline-block;margin:-4px 0 14px;background:#ffd84d;color:#2b1a24;font-weight:800;padding:6px 14px;border-radius:10px;transform:rotate(-1.5deg)}
+.eye{display:inline-block;background:var(--soft);color:var(--rose);font-weight:800;font-size:14px;padding:5px 14px;border-radius:99px;margin-bottom:10px;border:1px solid var(--line)}
+h2.two{font-weight:800}
+h2.two em{font-style:normal;color:var(--rose);display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chips span{border:1.5px solid var(--line);background:var(--bg);border-radius:99px;padding:6px 14px;font-weight:700;font-size:14px}
+.cta.gold{background:linear-gradient(180deg,#ffe07a,#f4b62a);color:#3a2306;box-shadow:0 6px 16px rgba(244,182,42,.35);flex-direction:column;gap:0;line-height:1.2;padding:8px 12px}
+.cta.gold small{font-size:13px;font-weight:700;opacity:.8}
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+@media(max-width:480px){.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.trust div{border:1.5px solid var(--line);border-radius:16px;padding:12px 8px;text-align:center;display:grid;justify-items:center;gap:2px}
+.trust svg{color:var(--rose);margin-bottom:4px}
+.trust b{font-size:14px;line-height:1.25}
+.trust span{font-size:13px;color:var(--mute)}
+.cmp{background:var(--soft)}
+.bars{background:var(--bg);border-radius:20px;padding:18px;display:grid;gap:14px;max-width:760px;border:1px solid var(--line)}
+.bar{display:grid;gap:4px}
+.bar i{display:block;height:12px;border-radius:99px}
+.bar.bad i{background:linear-gradient(90deg,#f3a3b2,#d8445e)}
+.bar.good i{background:linear-gradient(90deg,#8fd6a9,#1f9d55)}
+.bar span{font-size:14px;color:var(--mute)}
+.bars .note{margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+@media(max-width:700px){.cards{grid-template-columns:minmax(0,1fr)}}
+.cards div{background:var(--bg);border-radius:18px;padding:18px;border:1px solid var(--line)}
+.cards b{font-size:18px}
+.cards p{margin:4px 0 0;color:var(--mute)}
+.tint{background:var(--soft)}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--soft);border-radius:99px;padding:6px 14px;font-weight:700;font-size:14px}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--wa)}
+ul.ok{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:8px}
+ul.ok li{display:flex;gap:10px;align-items:flex-start}
+ul.ok svg{flex:none;margin-top:4px;color:var(--rose)}
+
+form{background:var(--soft);border-radius:20px;padding:20px;display:grid;gap:12px;margin-top:8px}
+form h3{margin:0}
+label{font-weight:700;font-size:14px;display:grid;gap:5px}
+input,select{width:100%;min-height:48px;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--bg);color:var(--ink)}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media(max-width:420px){.row2{grid-template-columns:minmax(0,1fr)}}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);width:max-content}
+.qty button{width:48px;height:48px;border:0;background:none;font-size:22px;color:var(--ink);cursor:pointer}
+.qty output{width:36px;text-align:center;font-weight:800}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border:0;border-radius:14px;background:var(--rosebg);color:var(--on);font-weight:800;font-size:18px;text-decoration:none;cursor:pointer;width:100%}
+.cta.wa{background:var(--wa)}
+.err{color:#c0284d;font-weight:700;font-size:14px;min-height:1em;margin:0}
+.total{display:flex;justify-content:space-between;font-weight:800;font-size:18px}
+.note{font-size:13px;color:var(--mute)}
+.assure{border:1.5px solid var(--line);border-radius:18px;padding:6px 18px;margin-top:14px}
+.assure div{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.assure div:last-child{border:0}
+.assure svg{flex:none;color:var(--rose)}
+
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--rose)}
+details[open] summary::after{content:"−"}
+details p,details ul{margin:10px 0 0;color:var(--mute)}
+
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:760px}
+@media(max-width:560px){.vids{gap:12px}}
+.vid video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000}
+.vid b{display:block;margin-top:8px}
+
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:24px;overflow:hidden;background:var(--soft)}
+.story+.story{margin-top:24px}
+.vid video[src*="coiffure"]{object-fit:contain}
+.story.flip img{order:2}
+.story img{width:100%;height:100%;min-height:340px;max-height:560px;object-fit:cover}
+.story .txt{padding:clamp(24px,5vw,56px);align-self:center}
+@media(max-width:760px){.story{grid-template-columns:minmax(0,1fr)}.story.flip img{order:0}.story img{min-height:0;aspect-ratio:4/4}}
+
+.figs{background:var(--rosebg);color:var(--on)}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+@media(max-width:760px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fig strong{display:block;font-family:"DM Serif Display",serif;font-size:clamp(34px,5vw,50px);line-height:1}
+.fig span{opacity:.92}
+
+.benef{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:760px){.benef{grid-template-columns:minmax(0,1fr)}}
+.benef img{border-radius:22px}
+
+.mpos{background:var(--bg);border:1.5px solid var(--line);border-radius:18px;padding:14px;margin-top:8px}
+.mlab{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-weight:700;color:var(--mute)}
+.mlab b{color:var(--rose);font-size:20px}
+.mlab{direction:ltr}.mlab span{unicode-bidi:plaintext}
+.pos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+@media(max-width:700px){.pos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pos figure{margin:0}
+.pos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.pos figcaption{font-weight:800;margin-top:8px}
+.pos figcaption span{display:block;font-weight:400;color:var(--mute);font-size:14px}
+.diag{background:#fff;border-radius:18px;padding:10px;border:1px solid var(--line)}
+
+.how{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
+.how video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000;max-width:380px}
+.steps{display:grid;gap:14px}
+.step{display:flex;gap:14px;background:var(--soft);border-radius:18px;padding:16px}
+.step b{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--rosebg);color:var(--on);font-weight:800}
+.step p{margin:0}
+.diags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+
+.faq{max-width:820px}
+
+.contact{background:var(--soft);text-align:center}
+.contact p{max-width:60ch;margin-inline:auto}
+.cbtn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:760px;margin:20px auto 0}
+@media(max-width:640px){.cbtn{grid-template-columns:minmax(0,1fr)}}
+.cta.fb{background:#1877f2}
+.cta.ig{background:linear-gradient(135deg,#f58529,#dd2a7b 55%,#8134af)}
+.cta.tel{background:var(--bg);color:var(--ink);border:1.5px solid var(--line)}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:96px;z-index:7;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.fab::after{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid var(--wa);animation:pulse 2s ease-out infinite}
+@keyframes pulse{from{transform:scale(1);opacity:.7}to{transform:scale(1.5);opacity:0}}
+@media(prefers-reduced-motion:reduce){.fab::after{animation:none}}
+footer{background:var(--soft);padding-block:40px 30px}
+footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media(max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+footer h3{font-size:20px}
+footer a{display:block;text-decoration:none;padding:4px 0}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);padding:10px max(16px,4vw) calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:10px}
+.sticky .cta{min-height:52px}
+.sticky .wa{flex:0 0 56px;width:56px}
+.papas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+.papas img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px}
+.csimg{display:block;width:100%;max-width:720px;margin:26px auto 0;border-radius:18px;box-shadow:0 8px 24px rgba(178,58,107,.12)}
+.csl{list-style:none;padding:0;margin:10px 0 14px}.csl li{position:relative;padding-inline-start:30px;margin:0 0 10px;line-height:1.6}.csl li:before{content:"✓";position:absolute;inset-inline-start:0;top:0;width:22px;height:22px;border-radius:50%;background:#b23a6b;color:#fff;font-size:13px;display:grid;place-items:center}
+.revs img.hid{display:none}.more{display:block;margin:6px auto 0;padding:12px 26px;border-radius:999px;border:1.5px solid #b23a6b;background:#fff;color:#b23a6b;font:inherit;font-weight:700;cursor:pointer}
+.revs{columns:3 240px;column-gap:14px}
+.revs img{width:100%;margin:0 0 14px;border-radius:16px;border:1px solid #f0d9e3;box-shadow:0 6px 18px rgba(178,58,107,.10);break-inside:avoid;background:#fff}
+.story+.story{margin-top:24px}
+.vid video[src*="coiffure"]{object-fit:contain}
+.cmpimg{width:100%;max-width:900px;display:block;margin:22px auto 0;border-radius:22px;box-shadow:0 10px 30px rgba(178,58,107,.15)}
+.cod{display:flex;align-items:center;gap:12px;background:#e9f7ef;border:2px solid #1f9d55;border-radius:16px;padding:10px 16px;margin:0 0 16px}
+.cod span{font-size:30px}.cod b{display:block;color:#16733d;font-size:20px;font-weight:900}.cod small{color:#2b4a36;font-weight:700;font-size:14px}
+</style>
+</head>
+<body>
+
+<div class="tick" aria-hidden="true"><span id="tick"></span></div>
+<div class="ann" data-t="ann"></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="media/logo.png" alt="For MyBaby" width="68" height="54"></a>
+    <nav><a href="#produit" data-t="nav1"></a><a href="#videos" data-t="nav2"></a><a href="#enfiler" data-t="nav3"></a><a href="#faq" data-t="nav4"></a></nav>
+    <div style="display:flex;gap:8px;align-items:center"><button type="button" class="lang" id="lang"></button><a class="ico" href="https://www.instagram.com/for_mybabym/" aria-label="Instagram" style="color:#dd2a7b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a class="ico" href="https://www.facebook.com/105880855770240" aria-label="Facebook" style="color:#1877f2"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></svg></a>
+    <a class="ico" id="waTop" href="#" aria-label="WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></svg>
+    </a></div>
+  </div>
+</header>
+
+<main id="top">
+<section class="wrap hero" id="produit">
+  <div class="gal">
+    <div class="slides" id="slides" tabindex="0" aria-label="Photos de l'écharpe"></div>
+    <button class="arrow l" id="prev" aria-label="Photo précédente">‹</button>
+    <button class="arrow r" id="next" aria-label="Photo suivante">›</button>
+    <div class="thumbs" id="thumbs"></div>
+  </div>
+
+  <div>
+    <span class="pill"><i></i><span data-t="stock"></span></span>
+    <h1 style="margin-top:14px" data-t="h1"></h1>
+    <div class="price"><strong id="price"></strong><s id="old"></s><span class="save" id="save"></span></div>
+    <p class="promo" data-t="promo"></p>
+    <p class="try" data-t="try"></p>
+    <div class="cod"><span>💵</span><div><b data-t="cod1"></b><small data-t="cod2"></small></div></div>
+    <div class="chips" id="chips"></div>
+    <p data-t="intro"></p>
+    <ul class="ok" id="perks"></ul>
+
+    <form id="order" novalidate>
+      <h3 data-t="order"></h3>
+      <label><span data-t="lnom"></span><input id="nom" name="nom" autocomplete="name" data-ph="phnom"></label>
+      <div class="row2">
+        <label><span data-t="ltel"></span><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 00 00 00 00"></label>
+        <label><span data-t="lville"></span><input id="ville" name="ville" autocomplete="address-level2" data-ph="phville"></label>
+      </div>
+      <label><span data-t="ladr"></span><input id="adresse" name="adresse" autocomplete="street-address" data-ph="phadr"></label>
+      <div class="row2">
+        <label><span data-t="lcol"></span><select id="couleur" name="couleur"></select></label>
+        <label><span data-t="lqty"></span>
+          <div class="qty"><button type="button" id="minus" aria-label="Moins">−</button><output id="q">1</output><button type="button" id="plus" aria-label="Plus">+</button></div>
+        </label>
+      </div>
+      <div class="total"><span data-t="total"></span><span id="total" dir="ltr"></span></div>
+      <p class="err" id="err" role="alert"></p>
+      <a class="cta gold" id="send" href="#"><span data-t="send"></span><small data-t="sendsub"></small></a>
+      <span class="note" style="text-align:center" data-t="snote"></span>
+    </form>
+
+    <div class="trust"><div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg><b data-t="tr0"></b><span data-t="tr0s"></span></div><div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b data-t="tr1"></b><span data-t="tr1s"></span></div><div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><b data-t="tr2"></b><span data-t="tr2s"></span></div><div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 13a8 8 0 0 1 16 0v4a2 2 0 0 1-2 2h-1v-6h3M4 13h3v6H6a2 2 0 0 1-2-2z"/></svg><b data-t="tr3"></b><span data-t="tr3s"></span></div></div>
+
+    <details open><summary data-t="dprod"></summary><ul id="specs"></ul></details>
+    <details><summary data-t="dliv"></summary><p data-t="dlivp"></p></details>
+  </div>
+</section>
+
+<section class="band wrap" id="videos">
+  <span class="eye" data-t="e_v"></span>
+  <h2 class="two"><span data-t="vhx"></span> <em data-t="vh2"></em></h2>
+  <p class="lead" data-t="vlead"></p>
+  <div class="vids">
+    <div class="vid"><video src="media/demo.mp4" poster="media/demo.jpg" controls playsinline preload="metadata"></video><b data-t="v1"></b></div>
+    <div class="vid"><video src="media/tuto.mp4" poster="media/tuto.jpg" controls muted playsinline preload="metadata"></video><b data-t="v2"></b></div>
+    <div class="vid"><video src="media/coiffure.mp4" poster="media/coiffure.jpg" controls playsinline preload="none"></video><b data-t="v3"></b></div>
+    <div class="vid"><video src="media/promo2.mp4" poster="media/promo2.jpg" controls playsinline preload="none"></video><b data-t="v4"></b></div>
+    <div class="vid"><video src="media/promo1.mp4" poster="media/promo1.jpg" controls playsinline preload="none"></video><b data-t="v5"></b></div>
+  </div>
+</section>
+
+<section class="band cmp">
+  <div class="wrap">
+    <span class="eye" data-t="e_c"></span>
+    <h2 class="two"><span data-t="ch1"></span> <em data-t="ch2"></em></h2>
+    <p class="lead" data-t="clead"></p>
+    <div class="bars">
+      <div class="bar bad"><b data-t="cb1"></b><i style="width:92%"></i><span data-t="cb1s"></span></div>
+      <div class="bar good"><b data-t="cb2"></b><i style="width:30%"></i><span data-t="cb2s"></span></div>
+      
+    </div>
+    <img class="cmpimg" src="media/comparaison.jpg" alt="" loading="lazy">
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section class="band figs">
+  <div class="wrap" id="figs"></div>
+</section>
+
+<section class="band wrap">
+  <div class="benef">
+    <img src="media/naissance.jpg" alt="" loading="lazy" style="aspect-ratio:4/5;object-fit:cover">
+    <div>
+      <span class="eye" data-t="e_b"></span>
+  <h2 class="two"><span data-t="bhx"></span> <em data-t="bh2"></em></h2>
+      <ul class="ok" id="benefs"></ul>
+      <div class="mpos">
+        <svg viewBox="0 0 320 200" role="img" aria-label="Position physiologique : dos arrondi en C et jambes en M">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="80" cy="46" r="24" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/>
+            <path d="M58 76 Q80 66 102 76 L108 128 Q80 136 52 128Z" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/>
+            <path d="M80 74 V124" stroke="var(--rose)" stroke-width="5" stroke-dasharray="2 9"/>
+            <path d="M54 128 Q36 150 46 176 M106 128 Q124 150 114 176" stroke="var(--ink)" stroke-width="3"/>
+            <path d="M46 176 L62 132 L80 150 L98 132 L114 176" stroke="var(--rose)" stroke-width="6"/>
+            <circle cx="238" cy="50" r="24" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/>
+            <path d="M226 74 Q196 110 214 150 Q230 176 262 168" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/>
+            <path d="M262 168 Q276 140 258 128 Q244 122 246 104 Q250 84 240 76" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/>
+            <path d="M224 82 Q200 112 216 146 Q228 166 252 162" stroke="var(--rose)" stroke-width="6"/>
+          </g>
+        </svg>
+        <div class="mlab"><span data-t="m1"></span><span data-t="m2"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band wrap">
+  <div class="story">
+    <img src="media/maman-occupee.jpg" alt="Une maman fait mille choses avec bébé dans l'écharpe" loading="lazy">
+    <div class="txt"><h2 data-t="s1h"></h2><p data-t="s1p"></p></div>
+  </div>
+  <div class="story flip">
+    <img src="media/sortie.jpg" alt="Une maman en sortie avec bébé dans l'écharpe" loading="lazy">
+    <div class="txt"><h2 data-t="s2h"></h2><p data-t="s2p"></p></div>
+  </div>
+  <div class="story">
+    <img src="media/maman-ecole.jpg" alt="" loading="lazy">
+    <div class="txt"><h2 data-t="s3h"></h2><p data-t="s3p"></p></div>
+  </div>
+</section>
+
+<section class="band tint" id="papa"><div class="wrap">
+  <span class="eye" data-t="e_pa"></span>
+  <h2 class="two"><span data-t="pahx"></span> <em data-t="pah2"></em></h2>
+  <p class="lead" data-t="palead"></p>
+  <div class="story flip">
+    <img src="media/papa-bisou.jpg" alt="" loading="lazy">
+    <div class="txt"><h2 data-t="pa1h"></h2><p data-t="pa1p"></p></div>
+  </div>
+  <div class="papas" id="papas"></div>
+</div></section>
+
+<section class="band wrap" id="cesar">
+  <span class="eye" data-t="e_cs"></span>
+  <h2 class="two"><span data-t="cshx"></span> <em data-t="csh2"></em></h2>
+  <p class="lead" data-t="cslead"></p>
+  <div class="story">
+    <img src="media/face.jpg" alt="" loading="lazy">
+    <div class="txt"><h2 data-t="cs1h"></h2><ul class="csl" id="csl"></ul><p class="note" data-t="csnote"></p></div>
+  </div>
+  <img class="csimg" src="media/maman-4.jpg" alt="" loading="lazy">
+</section>
+
+<section class="band tint" id="positions"><div class="wrap">
+  <span class="eye" data-t="e_p"></span>
+  <h2 class="two"><span data-t="phx"></span> <em data-t="ph2"></em></h2>
+  <p class="lead" data-t="plead"></p>
+  <div class="pos" id="pos"></div>
+</div></section>
+
+<section class="band wrap" id="enfiler">
+  <span class="eye" data-t="e_e"></span>
+  <h2 class="two"><span data-t="ehx"></span> <em data-t="eh2"></em></h2>
+  <div class="how">
+    <video src="media/tuto.mp4" poster="media/tuto.jpg" controls muted playsinline preload="none" aria-label="Tutoriel vidéo"></video>
+    <div>
+      <div class="steps" id="steps"></div>
+      <div class="diags">
+        <img class="diag" src="media/etapes-debout.jpg" alt="Étapes pour nouer l'écharpe debout" loading="lazy">
+        <img class="diag" src="media/etapes-assise.jpg" alt="Étapes pour installer bébé en position assise" loading="lazy">
+      </div>
+      <p class="note" style="margin-top:12px" data-t="enote"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band wrap faq" id="faq">
+  <span class="eye" data-t="e_f"></span>
+  <h2 class="two"><span data-t="fhx"></span> <em data-t="fh2"></em></h2>
+  <div id="faqs"></div>
+</section>
+</main>
+
+<section class="band wrap" id="avis" hidden>
+  <span class="eye" data-t="e_r"></span>
+  <h2 class="two"><span data-t="rhx"></span> <em data-t="rh2"></em></h2>
+  <p class="lead" data-t="rlead"></p>
+  <div class="revs" id="revs"></div>
+  <button type="button" class="more" id="revmore" data-t="rmore"></button>
+</section>
+
+<section class="band contact">
+  <div class="wrap">
+    <h2 data-t="ch"></h2>
+    <p data-t="cp"></p>
+    <div class="cbtn">
+      <a class="cta wa" id="waBand" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></svg>WhatsApp</a>
+      <a class="cta ig" href="https://www.instagram.com/for_mybabym/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@for_mybabym</a>
+      <a class="cta fb" href="https://www.facebook.com/105880855770240"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></svg>For MyBaby Maroc</a>
+      <a class="cta tel" href="tel:+212694837572"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>06 94 83 75 72</a>
+    </div>
+  </div>
+</section>
+
+<a class="fab" id="waFab" href="#" aria-label="Écrire sur WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></svg></a>
+
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="#top"><img src="media/logo.png" alt="For MyBaby" width="68" height="54"></a><p class="note" style="margin-top:8px" data-t="fdesc"></p></div>
+    <div><h3 data-t="flinks"></h3><a href="#produit" data-t="nav1"></a><a href="#videos" data-t="nav2"></a><a href="#enfiler" data-t="nav3"></a><a href="#faq" data-t="fh"></a></div>
+    <div><h3 data-t="fcont"></h3><a id="waFoot" href="#" data-t="fwa"></a><a href="tel:+212694837572" data-t="ftel"></a><a href="https://for-mybaby.ma">for-mybaby.ma</a><a href="https://www.instagram.com/for_mybabym/">Instagram : @for_mybabym</a><a href="https://www.facebook.com/105880855770240">Facebook : For MyBaby Maroc</a></div>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="cta gold" href="#order" data-t="buy"></a>
+
+</div>
+
+<script>
+{
+// ===== À modifier =====
+const PRIX = 169;               // prix en DH
+const ANCIEN = 199;             // ancien prix barré (0 pour le cacher)
+const WA = '212694837572';      // numéro WhatsApp au format international
+// ======================
+
+const $ = id => document.getElementById(id);
+const check = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const waLink = t => 'https://wa.me/' + WA + (t ? '?text=' + encodeURIComponent(t) : '');
+const fmt = n => n + ' DH';
+
+$('price').textContent = fmt(PRIX);
+if (ANCIEN) { $('old').textContent = fmt(ANCIEN); $('save').textContent = '−' + (ANCIEN - PRIX) + ' DH'; } else $('save').remove();
+
+const photos = ['poster', 'tissu', 'papa-souk', 'poster-cesar', 'poster-peau', 'produit', 'poster-linge', 'poster-cuisine', 'regard', 'naissance', 'nature', 'face', 'papa-bisou', 'hanche', 'dos'];
+const CAPS = {"fr": [null, null, ["", "Avec papa au marché, les mains libres", "Bébé apaisé, tout contre lui"], null, null, ["Très bonne qualité", "Tissu doux et extensible, supporte jusqu'à 15 kg", "Essayez avant de payer"], null, null, ["Dès la 1re semaine", "Bébé contre votre cœur, votre dos soulagé", "Jusqu'à 15 kg"], ["Position berceau", "Peau à peau, bébé s’apaise contre vous", "Favorise l'allaitement"], ["", "Les mains libres, partout", "5,40 m de longueur"], ["Promo", "PRICE au lieu de OLD", "Prix livraison incluse, partout au Maroc"], ["Papa aussi", "Papa aussi peut porter bébé", "La même écharpe pour maman et papa"], ["", "Tendresse et chaleur, bébé toujours contre vous", "Il vous sent et se rassure"], ["", "Mains libres pour tout faire", "De la première semaine jusqu'à 2 ans"]], "ar": [null, null, ["", "مع البابا فالسوق، ويديه حرين", "البيبي مرتاح وقريب منو"], null, null, ["جودة عالية", "ثوب رطب وكيتمد، كيتحمل حتى 15 كيلو", "قلبي الطلبية قبل ما تخلصي"], null, null, ["من الأسبوع الأول", "البيبي قريب من قلبك، وظهرك مرتاح", "حتى 15 كيلو"], ["وضعية المهد", "بو آ بو، والبيبي كيرتاح فحضنك", "كتسهل الرضاعة"], ["", "يديك حرين فين ما مشيتي", "5,40 متر ديال الطول"], ["البرومو", "PRICE عوض OLD", "الثمن شامل للتوصيل لجميع المدن"], ["حتى البابا", "البابا حتى هو يقدر يهز البيبي", "نفس الشال للماما والبابا"], ["", "حنان ودفا، البيبي ديما حداك", "كيحس بيك وكيرتاح"], ["", "يديك حرين، وتقضي شغالك", "من الأسبوع الأول حتى 2 سنين"]]};
+const drawSlides = lang => {
+  const c = sl.clientWidth ? Math.round(sl.scrollLeft / sl.clientWidth) : 0;
+  sl.innerHTML = photos.map((p,i) => {
+    const k = CAPS[lang][i];
+    let cap = '';
+    if (k) {
+      const t = k[1].replace('PRICE', '<bdi dir="ltr">' + fmt(PRIX) + '</bdi>').replace('OLD', '<bdi dir="ltr">' + fmt(ANCIEN) + '</bdi>');
+      cap = (k[0] ? '<span class="tag">' + k[0] + '</span>' : '') + '<div class="cap"><b>' + t + '</b><i>' + k[2] + '</i></div>';
+    }
+    return '<div class="slide" dir="' + (lang === 'ar' ? 'rtl' : 'ltr') + '"><img src="media/' + p + '.jpg" alt="' + (k ? k[1].replace(/PRICE|OLD/g,'') : 'For MyBaby') + '"' + (i ? ' loading="lazy"' : '') + '>' + cap + '</div>';
+  }).join('');
+  sl.scrollLeft = c * sl.clientWidth;
+};
+$('thumbs').innerHTML = photos.map((p,i) => '<button type="button" data-i="' + i + '" aria-label="Photo ' + (i+1) + '"><img src="media/' + p + '.jpg" alt=""></button>').join('');
+const sl = $('slides');
+const go = i => { const n = photos.length; i = (i + n) % n; sl.scrollTo({left: i * sl.clientWidth, behavior: 'smooth'}); };
+const cur = () => Math.round(sl.scrollLeft / sl.clientWidth);
+const mark = () => { const c = cur(); [...$('thumbs').children].forEach((b,i) => b.setAttribute('aria-current', i === c)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark));
+$('prev').onclick = () => go(cur() - 1);
+$('next').onclick = () => go(cur() + 1);
+$('thumbs').onclick = e => { const b = e.target.closest('button'); if (b) go(+b.dataset.i); };
+sl.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') go(cur() - 1); if (e.key === 'ArrowRight') go(cur() + 1); });
+mark();
+
+const T = {fr: {"ann": "Livraison jusqu'à votre porte partout au Maroc · Paiement à la livraison", "nav1": "L'écharpe", "nav2": "Vidéos", "nav3": "Comment l'enfiler", "nav4": "Questions", "stock": "En stock, livré en 24 h partout au Maroc", "h1": "Écharpe de portage physiologique, porte-bébé naissance", "promo": "Prix promo · livraison jusqu'à votre porte partout au Maroc", "intro": "Un porte-bébé physiologique adapté au nouveau-né : bébé tout contre vous, vos mains libres. Un tissu doux et extensible, léger et résistant, qui supporte jusqu'à 15 kg et soulage votre dos et vos épaules, dès la première semaine.", "order": "Commandez maintenant", "lnom": "Nom complet", "ltel": "Téléphone", "lville": "Ville", "ladr": "Adresse", "lcol": "Couleur", "lqty": "Quantité", "total": "Total", "send": "Confirmer ma commande", "snote": "Paiement à la livraison", "as1": "<b>Livraison jusqu'à votre porte</b> dans toutes les villes du Maroc", "as2": "<b>Paiement à la livraison</b> : essayez-la avant de payer", "as3": "Une question ? WhatsApp <b>06 94 83 75 72</b>", "dprod": "Détails du produit", "dliv": "Livraison et paiement", "vh": "Elle se porte en quelques secondes", "vlead": "Regardez l'écharpe For MyBaby portée au quotidien, et comment la nouer pas à pas.", "v1": "Bébé contre maman, mains libres", "v2": "Tutoriel : comment la nouer", "bh": "Pensée pour vous deux", "m1": "Jambes en <b>M</b>", "s1h": "Mille choses à faire, bébé tout contre vous", "s2h": "Le marché, les courses, les visites", "ph": "Plusieurs façons de porter", "plead": "Un seul porte-bébé qui accompagne bébé de la première semaine jusqu'à 2 ans, avec plusieurs façons de porter.", "eh": "Comment l'enfiler", "enote": "Le visage de bébé doit toujours rester visible et dégagé, son menton loin de sa poitrine.", "fh": "Questions fréquentes", "ch": "Une question ? Écrivez-nous", "cp": "Appelez-nous ou écrivez-nous sur WhatsApp au <b>06 94 83 75 72</b>, et suivez-nous sur Instagram et Facebook.", "fdesc": "Des produits doux et pratiques pour bébé et maman, livrés partout au Maroc.", "flinks": "Liens", "fcont": "Contact", "buy": "Acheter maintenant", "dlivp": "Livraison jusqu'à votre porte dans toutes les villes du Maroc. Nous vous appelons pour confirmer la commande. Vous ouvrez le colis, vous essayez l'écharpe, puis vous payez en espèces.", "m2": "Dos arrondi en <b>C</b>", "s1p": "Cuisine, ménage, les grands à gérer… Bébé dort contre votre cœur et vous retrouvez vos deux mains, sans le poser.", "s2p": "Bébé reste au chaud et rassuré, et votre dos ne porte plus tout le poids dans les bras.", "fwa": "WhatsApp : 06 94 83 75 72", "ftel": "Téléphone : 06 94 83 75 72", "phnom": "Votre nom", "phville": "Casablanca", "phadr": "Quartier, rue, n°", "try": "Essayez-la avant de payer 💛", "lang": "العربية", "tick": "Livraison jusqu'à votre porte  ·  Essayez avant de payer  ·  Dès la première semaine  ·  ", "perks": ["Soulage le dos et les épaules", "Soutient la tête, la nuque et le dos de bébé", "Allaitement discret pendant le portage", "De la première semaine jusqu'à 2 ans"], "specs": ["Porte-bébé naissance, adapté au nouveau-né", "Tissu doux et extensible, de très bonne qualité", "Léger et résistant, supporte jusqu'à 15 kg", "Longueur : 5,40 mètres", "Âge : de la première semaine jusqu'à 2 ans (15 kg)", "Écharpe longue à nouer, sans boucles ni attaches", "Coloris : gris foncé"], "colors": ["Gris foncé"], "figs": [["169 DH", "livraison jusqu'à votre porte partout au Maroc"], ["15 kg", "de la première semaine à 2 ans"], ["Léger", "et résistant, très bonne qualité"], ["5,40 m", "de longueur, pour un portage enveloppant"]], "benefs": ["Soulage et protège vos muscles : dos, épaules, bras", "Garde les jambes de bébé écartées en M et soutient sa tête, sa nuque et sa colonne, une position bonne pour ses hanches", "Peau à peau : bébé est tout contre vous, il sent votre chaleur, entend votre cœur et s'apaise", "Favorise l'allaitement : bébé est près du sein, vous pouvez allaiter pendant le portage, l'écharpe sert de voile", "Un bébé porté pleure moins, car il se sent en sécurité", "La position verticale l'aide à faire son rot et limite les régurgitations", "Renforce le lien entre vous et bébé", "Élégante et discrète, elle se porte sur toutes vos tenues"], "pos": [["Les positions possibles", "Selon l'âge de bébé"], ["Berceau croisé", "Dès la naissance"], ["Sur la hanche", "Mains libres"], ["Sur le dos", "Bébé rassuré"], ["Nouveau-né blotti", "Dès la première semaine"], ["En promenade", "Au quotidien"]], "steps": ["Placez le milieu de l'écharpe sur votre ventre, croisez les pans dans le dos et ramenez-les sur les épaules.", "Croisez les deux pans sur votre ventre, passez-les sous la bande et nouez dans le dos : la base est prête.", "Glissez bébé dans la poche, jambes en M, genoux plus hauts que les fesses, assez haut pour l'embrasser sur la tête.", "Étalez les pans sur son dos jusqu'à la nuque et ajustez pour un maintien ferme."], "faqs": [["Dès quel âge puis-je l'utiliser ?", "Ce porte-bébé convient au nouveau-né : de la première semaine jusqu'à 2 ans, soit jusqu'à 15 kg. Gardez toujours le visage de bébé visible et son menton loin de sa poitrine."], ["Est-ce difficile à nouer ?", "Non. Regardez le tutoriel vidéo et entraînez-vous deux ou trois fois devant un miroir : ensuite, elle se met en quelques secondes."], ["Puis-je allaiter avec ?", "Oui, en desserrant légèrement l'écharpe pour placer bébé, puis en la réajustant après la tétée. L'écharpe sert aussi de voile."], ["Comment se passe la livraison ?", "Nous vous appelons pour confirmer, puis le colis arrive jusqu'à votre porte, partout au Maroc. Vous l'essayez avant de payer."], ["Comment la laver ?", "Lavage doux en machine et séchage à l'air libre gardent le tissu doux et souple."]], "err": ["Indiquez votre nom.", "Indiquez un numéro de téléphone valide.", "Indiquez votre ville."], "msg": ["Nouvelle commande - Écharpe de portage", "Nom", "Téléphone", "Ville", "Adresse", "Couleur", "Quantité", "Total", "Paiement à la livraison"], "waq": "Bonjour, j'ai une question sur l'écharpe de portage.", "e_v": "Vidéos", "vhx": "Elle se porte", "vh2": "en quelques secondes", "e_b": "Les avantages", "bhx": "Pensée", "bh2": "pour vous deux", "e_p": "Positions", "phx": "Plusieurs façons", "ph2": "de porter", "e_e": "Tutoriel", "ehx": "Comment", "eh2": "l'enfiler ?", "e_f": "FAQ", "fhx": "Questions", "fh2": "fréquentes", "chips": ["Porte-bébé naissance", "Tissu extensible", "Léger et résistant", "5,40 m", "Dès la 1re semaine", "Jusqu'à 15 kg"], "sendsub": "Essayez-la devant le livreur, puis payez", "tr0": "Paiement à la livraison", "tr0s": "Essayez, puis payez", "tr1": "Jusqu'à votre porte", "tr1s": "Toutes les villes du Maroc", "tr2": "Très bonne qualité", "tr2s": "Tissu léger et résistant, jusqu'à 15 kg", "tr3": "Service WhatsApp", "tr3s": "06 94 83 75 72", "e_c": "La différence", "ch1": "Vos bras fatiguent,", "ch2": "le portage vous soulage", "clead": "Porter bébé dans les bras met tout le poids sur vos bras et votre dos. L'écharpe répartit son poids sur vos épaules, votre dos et vos hanches.", "cb1": "Dans les bras", "cb1s": "Bras et dos fatigués vite", "cb2": "Avec l'écharpe For MyBaby", "cb2s": "Poids réparti, mains libres", "cnote": "Schéma pour illustrer l'idée, pas une mesure.", "cards": [["Bébé contre votre cœur", "Il entend vos battements et se calme plus vite."], ["Vos deux mains libres", "Cuisine, ménage, courses : vous continuez votre journée."], ["Position physiologique", "Jambes en M, dos arrondi, tête et nuque soutenues."]], "v3": "Vous vous préparez, bébé contre vous", "v4": "Une écharpe, plusieurs positions", "v5": "La position physiologique", "s3h": "Le grand à la main, le petit contre votre cœur", "s3p": "Vous emmenez le grand à l'école ou au parc, et bébé est en sécurité contre vous. Vos deux mains restent libres pour vos enfants.", "e_pa": "Papa aussi", "pahx": "Papa aussi", "pah2": "peut porter", "palead": "L'écharpe n'est pas que pour maman. Papa peut aussi porter bébé : maman souffle un peu, et bébé crée un lien fort avec son papa.", "pa1h": "Un moment rien qu’à eux", "pa1p": "Bébé contre le cœur de papa, il le sent et s'apaise. Et papa garde les mains libres : courses, cuisine, balade, pendant que maman se repose.", "e_r": "Avis clients", "rhx": "Ce que disent", "rh2": "les mamans", "rlead": "Messages et commentaires de clientes For MyBaby.", "rmore": "Voir plus d'avis", "cod1": "Paiement à la livraison", "cod2": "Vous ouvrez le colis, vous vérifiez l'écharpe, puis vous payez", "e_cs": "Née par césarienne ?", "cshx": "Vous aussi", "csh2": "pouvez l'utiliser", "cslead": "Beaucoup de mamans nous demandent : « J'ai accouché par césarienne, est-ce que je peux utiliser l'écharpe ? » Oui : accouchement naturel ou césarienne, dès que votre médecin vous donne son feu vert.", "cs1h": "Pourquoi elle convient après une césarienne ?", "csl": ["Le poids de bébé est réparti sur les deux épaules et le dos : bébé paraît plus léger et vous ne le portez plus seulement à bout de bras.", "Sans boucles ni ceinture rigide qui appuie sur le ventre : un tissu doux et extensible.", "C'est vous qui choisissez où passe le tissu et où faire le nœud, loin de la cicatrice.", "Bébé contre vous et apaisé, vos mains libres, sans devoir vous pencher sans cesse pour le prendre et le poser."], "csnote": "⚠️ Demandez l'avis de votre médecin avant de commencer. En cas de douleur ou de pression sur la cicatrice, retirez l'écharpe et reposez-vous."}, ar: {"ann": "التوصيل حتى لباب الدار لجميع المدن المغربية والنواحي · الدفع عند الاستلام", "nav1": "الشال", "nav2": "فيديوهات", "nav3": "كيفاش يتلبس", "nav4": "أسئلة", "stock": "متوفر، كيوصلك ف 24 ساعة فين ما كنتي فالمغرب", "h1": "الشال الصحي لحمل الرضيع، ركاب لحديثي الولادة", "promo": "ثمن البرومو · التوصيل حتى لباب الدار لجميع المدن", "intro": "البيبي ديما قريب منك، ويديك حرين. حمال (ركاب) صحي مناسب لحديثي الولادة: ثوب رطب وكيتمد، خفيف وصحيح، كيتحمل حتى 15 كيلو، كيريح ظهرك وكتافك، من الأسبوع الأول.", "order": "اطلبي دابا", "lnom": "الاسم الكامل", "ltel": "رقم الهاتف", "lville": "المدينة", "ladr": "العنوان", "lcol": "اللون", "lqty": "الكمية", "total": "المجموع", "send": "أكدي الطلب ديالك", "snote": "الدفع عند الاستلام", "as1": "<b>التوصيل حتى لباب الدار</b> لجميع المدن المغربية والنواحي", "as2": "<b>الدفع عند الاستلام</b>: جربيه عاد خلصي", "as3": "عندك سؤال؟ واتساب <b dir=\"ltr\">06 94 83 75 72</b>", "dprod": "تفاصيل المنتوج", "dliv": "التوصيل والدفع", "vh": "كيتلبس فثواني", "vlead": "شوفي الشال ديال For MyBaby فالحياة اليومية، وكيفاش يتعقد خطوة بخطوة.", "v1": "البيبي فحضن ماما، واليدين حرين", "v2": "شرح: كيفاش يتعقد", "bh": "مصمم ليك ولبيبي", "m1": "الرجلين فشكل <b>M</b>", "s1h": "ألف شغل كتقضيه، والبيبي فحضنك", "s2h": "السوق، التقضية، الزيارات", "ph": "بزاف ديال الطرق باش تحمليه", "plead": "حمال واحد كيرافق البيبي من الأسبوع الأول حتى 2 سنين، وبزاف ديال الطرق باش تحمليه.", "eh": "كيفاش يتلبس", "enote": "وجه البيبي خاصو ديما يكون باين ومكشوف، والدقن ديالو بعيد على صدرو.", "fh": "الأسئلة اللي كتتعاود", "ch": "عندك سؤال؟ كتبي لينا", "cp": "عيطي لينا ولا كتبي لينا فالواتساب على <b dir=\"ltr\">06 94 83 75 72</b>، وتابعينا فإنستغرام وفيسبوك.", "fdesc": "منتوجات رطبة وعملية للبيبي والماما، كتوصل لجميع المدن المغربية.", "flinks": "روابط", "fcont": "تواصل معنا", "buy": "اشتري الآن", "dlivp": "التوصيل حتى لباب الدار لجميع المدن المغربية والنواحي. كنعيطو ليك باش نأكدو الطلب. كتحلي الكولي، كتجربي الشال، ومن بعد كتخلصي كاش.", "m2": "الظهر مقوس فشكل <b>C</b>", "s1p": "الكوزينة، ولادك الآخرين... البيبي ناعس قريب من قلبك، ونتي رجعو ليك يديك بجوج بلا ما تحطيه.", "s2p": "البيبي دافي ومرتاح، وظهرك ما بقاش كيهز الثقل كامل فيديك.", "fwa": "واتساب: <span dir=\"ltr\">06 94 83 75 72</span>", "ftel": "الهاتف: <span dir=\"ltr\">06 94 83 75 72</span>", "phnom": "سميتك", "phville": "الدار البيضاء", "phadr": "الحي، الزنقة، الرقم", "try": "قلبي الطلبية ديالك قبل ما تخلصي 💛", "lang": "Français", "tick": "التوصيل حتى لباب الدار  ·  جربيه عاد خلصي  ·  من الأسبوع الأول  ·  ", "perks": ["كيريح الظهر والكتاف", "كيدعم الراس والرقبة والظهر ديال البيبي", "تقدري ترضعي وانتي حاملاه", "من الأسبوع الأول حتى 2 سنين"], "specs": ["ركاب (حمال) مناسب لحديثي الولادة", "ثوب رطب وكيتمد، جودة عالية بزاف", "خفيف وصحيح، كيتحمل حتى 15 كيلو", "الطول: 5,40 متر", "العمر: من الأسبوع الأول حتى 2 سنين (15 كيلو)", "شال طويل كيتعقد، بلا بوكلات", "اللون: رمادي غامق"], "colors": ["رمادي غامق"], "figs": [["169 DH", "التوصيل حتى لباب الدار لجميع المدن"], ["15 كيلو", "من الأسبوع الأول حتى 2 سنين"], ["خفيف", "وصحيح، جودة عالية"], ["5,40 m", "ديال الطول، باش يلف البيبي مزيان"]], "benefs": ["كيريح ويحمي العضلات ديالك: الظهر، الكتاف، اليدين", "كيخلي رجلين البيبي متباعدين فشكل M، وكيدعم راسو ورقبتو والعمود الفقري، وهادي مزيانة للورك ديالو", "بو آ بو (peau à peau): البيبي لاصق فيك، كيحس بالدفء ديالك وكيسمع دقات قلبك، وكيرتاح", "كيسهل الرضاعة: البيبي قريب من الثدي، تقدري ترضعيه وهو فالشال، والشال كيغطيك", "البيبي اللي كيتحمل كيبكي قل، حيت كيحس براسو فالأمان", "الوضعية الواقفة كتعاون البيبي يتكرع، وكتنقص من رجوع الحليب", "كيقوي العلاقة بينك وبين البيبي", "أنيق، وكيمشي مع جميع الحوايج ديالك"], "pos": [["الوضعيات الممكنة", "حسب العمر ديال البيبي"], ["قدامك، مقاطع", "من الولادة"], ["على الجنب", "يديك حرين"], ["على الظهر", "البيبي فالأمان"], ["البيبي الصغير ملفوف", "من الأسبوع الأول"], ["فالتسارية", "كل نهار"]], "steps": ["حطي الوسط ديال الشال على كرشك، قاطعي الطرفين فالظهر ورجعيهم على الكتاف.", "قاطعي الطرفين على كرشك، دوزيهم تحت الحزام وعقديهم فالظهر: القاعدة واجدة.", "دخلي البيبي فالجيب، رجليه فشكل M والركابي أعلى من المؤخرة، وطالع بزاف حتى تقدري تبوسيه فراسو.", "حلي الطرفين على ظهرو حتى للرقبة، وزيري مزيان باش يكون شاد."], "faqs": [["من أي عمر نقدر نستعملو؟", "الحمال مناسب لحديثي الولادة: من الأسبوع الأول حتى 2 سنين، يعني حتى 15 كيلو. خلي ديما وجه البيبي باين والدقن ديالو بعيد على صدرو."], ["واش صعيب باش يتعقد؟", "لا. شوفي فيديو الشرح وجربي جوج ولا تلاتة ديال المرات قدام المراية، ومن بعد كيتلبس فثواني."], ["واش نقدر نرضع بيه؟", "إيه، رخفي الشال شوية باش تحطي البيبي، ومن بعد زيريه ملي يسالي. والشال كيغطيك حتى هو."], ["كيفاش كيدوز التوصيل؟", "كنعيطو ليك باش نأكدو، ومن بعد الكولي كيوصلك حتى لباب الدار فجميع المدن المغربية والنواحي. كتجربيه عاد كتخلصي."], ["كيفاش نصبنو؟", "صابون خفيف فالماشينة، ونشريه فالهوا باش يبقى الثوب رطب."]], "err": ["كتبي سميتك.", "كتبي رقم هاتف صحيح.", "كتبي المدينة ديالك."], "msg": ["طلب جديد - الشال الصحي", "الاسم", "الهاتف", "المدينة", "العنوان", "اللون", "الكمية", "المجموع", "الدفع عند الاستلام"], "waq": "السلام، عندي سؤال على الشال الصحي.", "e_v": "فيديوهات", "vhx": "كيتلبس", "vh2": "فثواني", "e_b": "المميزات", "bhx": "مصمم", "bh2": "ليك ولبيبي", "e_p": "الوضعيات", "phx": "بزاف ديال الطرق", "ph2": "باش تحمليه", "e_e": "الشرح", "ehx": "كيفاش", "eh2": "كيتلبس؟", "e_f": "الأسئلة", "fhx": "الأسئلة", "fh2": "اللي كتتعاود", "chips": ["مناسب لحديثي الولادة", "ثوب كيتمد", "خفيف وصحيح", "5,40 متر", "من الأسبوع الأول", "حتى 15 كيلو"], "sendsub": "جربيه قدام الموزع، عاد خلصي", "tr0": "الدفع عند الاستلام", "tr0s": "جربي عاد خلصي", "tr1": "حتى لباب الدار", "tr1s": "جميع المدن والنواحي", "tr2": "جودة عالية", "tr2s": "ثوب خفيف وصحيح، كيتحمل حتى 15 كيلو", "tr3": "خدمة فالواتساب", "tr3s": "<span dir=\"ltr\">06 94 83 75 72</span>", "e_c": "الفرق", "ch1": "يديك كيعياو،", "ch2": "والشال كيريحك", "clead": "ملي كتهزي البيبي فيديك، الثقل كامل كيجي على يديك وظهرك. الشال كيوزع الثقل على الكتاف والظهر والوراك.", "cb1": "فاليدين", "cb1s": "اليدين والظهر كيعياو بزربة", "cb2": "بالشال ديال For MyBaby", "cb2s": "الثقل متوزع، واليدين حرين", "cnote": "رسم توضيحي للفكرة، ماشي قياس.", "cards": [["البيبي حدا قلبك", "كيسمع دقات قلبك وكيتهنى بزربة."], ["يديك بجوج حرين", "الكوزينة، التقضية: كتكملي نهارك عادي."], ["الوضعية الصحية", "الرجلين فشكل M، الظهر مقوس، الراس والرقبة مسنودين."]], "v3": "كتوجدي راسك، والبيبي فحضنك", "v4": "شال واحد، بزاف ديال الوضعيات", "v5": "الوضعية الفيزيولوجية الصحية", "s3h": "ولدك الآخر فيدك، والبيبي حدا قلبك", "s3p": "كتديّ ولدك الآخر للمدرسة ولا للجردة، والبيبي آمن فحضنك. يديك خاويين لوليداتك بجوج.", "e_pa": "حتى بابا", "pahx": "بابا حتى هو", "pah2": "يقدر يعاون", "palead": "الشال ماشي غير للماما. بابا حتى هو يقدر يحمل البيبي فيه، وهكا كتريحي شوية، والبيبي كيتعلق بباباه.", "pa1h": "وقت خاص بين البيبي وباباه", "pa1p": "البيبي حدا قلب باباه، كيحس بيه وكيرتاح. وبابا يديه حرين: يتقضى، يطيب، ولا يتسارى، والماما ترتاح شوية.", "e_r": "آراء الكليان", "rhx": "شنو قالو", "rh2": "الأمهات علينا", "rlead": "رسائل وتعليقات من كليان For MyBaby.", "rmore": "شوفي آراء أخرى", "cod1": "الدفع عند الاستلام", "cod2": "كتحلي الكولي، كتقلبي الطلبية ديالك، عاد كتخلصي", "e_cs": "ولدتي بالسيزاريان؟", "cshx": "حتى انتي", "csh2": "تقدري تستعمليه", "cslead": "بزاف ديال الأمهات كيسولونا: «واش واخا ولدت بالسيزاريان نقدر نستعمل الشال؟» الجواب: إيه، سواء ولدتي طبيعي ولا بالسيزاريان، من بعد ما يعطيك الطبيب الضو الأخضر.", "cs1h": "علاش مناسب للماما اللي ولدات بالسيزاريان؟", "csl": ["كيفرّق الثقل ديال البيبي على الكتاف والظهر بجوج، وهكا كيجيك خفيف فالهزة، وما بقيتيش هازاه غير بيديك.", "بلا بوكلات وبلا سمطة قاصحة كتضغط على الكرش: ثوب رطب وكيتمد.", "انتي اللي كتحكمي فين يجي الثوب وفين تعقدي العقدة، وتقدري تخليهم بعاد على الجرح.", "البيبي حداك وكيرتاح، ويديك حرين، وما كتحتاجيش تبقاي تنحني وتهزي وتحطي."], "csnote": "⚠️ قبل ما تبداي، استشيري الطبيب ديالك. وإلا حسيتي بشي ألم ولا ضغط على الجرح، حيدي الشال وريحي."}};
+const REVIEWS = ["avis-01.jpg", "avis-02.jpg", "avis-03.jpg", "avis-04.jpg", "avis-05.jpg", "avis-06.jpg", "avis-07.jpg", "avis-08.jpg", "avis-09.jpg", "avis-10.jpg", "avis-11.jpg", "avis-12.jpg", "avis-13.jpg", "avis-14.jpg", "avis-15.jpg", "avis-16.jpg", "avis-17.jpg", "avis-18.jpg"];
+const PAPAS = ['papa-the.jpg','papa-souk.jpg'];
+(function(){const r=document.getElementById('revs');if(REVIEWS.length){REVIEWS.forEach((f,k)=>{const i=new Image();i.src='media/avis/'+f;i.loading='lazy';i.alt='';if(k>5)i.className='hid';r.appendChild(i)});const mb=document.getElementById('revmore');if(REVIEWS.length<7)mb.hidden=true;mb.onclick=()=>{r.querySelectorAll('.hid').forEach(x=>x.classList.remove('hid'));mb.hidden=true};document.getElementById('avis').hidden=false}
+const pp=document.getElementById('papas');PAPAS.forEach(f=>{const i=new Image();i.src='media/'+f;i.loading='lazy';i.alt='';pp.appendChild(i)})})();
+const posImg = ['positions','regard','hanche','dos','naissance','nature'];
+let L;
+const render = lang => {
+  L = T[lang];
+  const html = document.documentElement;
+  html.lang = lang; html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  drawSlides(lang);
+  document.querySelectorAll('[data-t]').forEach(e => e.innerHTML = L[e.dataset.t]);
+  document.querySelectorAll('[data-ph]').forEach(e => e.placeholder = L[e.dataset.ph]);
+  $('lang').textContent = L.lang;
+  $('tick').textContent = Array(8).fill(L.tick).join('');
+  for (const id of ['waTop','waFoot','waBand','waFab']) $(id).href = waLink(L.waq);
+  $('chips').innerHTML = L.chips.map(c => '<span>' + c + '</span>').join('');
+  $('cards').innerHTML = L.cards.map(c => '<div><b>' + c[0] + '</b><p>' + c[1] + '</p></div>').join('');
+  $('perks').innerHTML = L.perks.map(p => '<li>' + check + '<span>' + p + '</span></li>').join('');
+  $('specs').innerHTML = L.specs.map(x => '<li>' + x + '</li>').join('');
+  const ci = $('couleur').selectedIndex;
+  $('couleur').innerHTML = L.colors.map(c => '<option>' + c + '</option>').join('');
+  if (ci > 0) $('couleur').selectedIndex = ci;
+  $('figs').innerHTML = L.figs.map(f => '<div class="fig"><strong>' + f[0] + '</strong><span>' + f[1] + '</span></div>').join('');
+  $('csl').innerHTML = L.csl.map(p => '<li>' + p + '</li>').join('');
+  $('benefs').innerHTML = L.benefs.map(p => '<li>' + check + '<span>' + p + '</span></li>').join('');
+  $('pos').innerHTML = L.pos.map((p,i) => '<figure><img ' + (i ? '' : 'class="diag" style="object-fit:contain"') + ' src="media/' + posImg[i] + '.jpg" alt="' + p[0] + '" loading="lazy"><figcaption>' + p[0] + '<span>' + p[1] + '</span></figcaption></figure>').join('');
+  $('steps').innerHTML = L.steps.map((x,i) => '<div class="step"><b>' + (i+1) + '</b><p>' + x + '</p></div>').join('');
+  $('faqs').innerHTML = L.faqs.map(f => '<details><summary>' + f[0] + '</summary><p>' + f[1] + '</p></details>').join('');
+  $('err').textContent = '';
+  try { localStorage.setItem('fmb-lang', lang); } catch (e) {}
+};
+let start = 'ar';
+try { start = localStorage.getItem('fmb-lang') || 'ar'; } catch (e) {}
+if (location.hash === '#fr') start = 'fr';
+if (location.hash === '#ar') start = 'ar';
+render(start);
+$('lang').onclick = () => { render(document.documentElement.lang === 'ar' ? 'fr' : 'ar'); window.scrollTo(0, 0); };
+
+let q = 1;
+const upd = () => { $('q').textContent = q; $('total').textContent = fmt(PRIX * q); };
+$('minus').onclick = () => { if (q > 1) { q--; upd(); } };
+$('plus').onclick = () => { if (q < 10) { q++; upd(); } };
+upd();
+
+$('send').addEventListener('click', e => {
+  const v = id => $(id).value.trim();
+  const tel = v('tel').replace(/\D/g, '');
+  let msg = '';
+  if (!v('nom')) msg = L.err[0];
+  else if (tel.length < 9) msg = L.err[1];
+  else if (!v('ville')) msg = L.err[2];
+  $('err').textContent = msg;
+  if (msg) { e.preventDefault(); return; }
+  const m = L.msg;
+  const txt = m[0] + '\n' + m[1] + ' : ' + v('nom') + '\n' + m[2] + ' : ' + v('tel') + '\n' + m[3] + ' : ' + v('ville') +
+    '\n' + m[4] + ' : ' + v('adresse') + '\n' + m[5] + ' : ' + $('couleur').value + '\n' + m[6] + ' : ' + q + '\n' + m[7] + ' : ' + fmt(PRIX * q) + '\n' + m[8];
+  $('send').href = waLink(txt);
+  $('send').target = '_blank';
+});
+$('order').addEventListener('submit', e => e.preventDefault());
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
