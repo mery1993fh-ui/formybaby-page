@@ -7,8 +7,8 @@
 
 
   var TR = {
-    ar: {'Prénom': 'الاسم', 'Nom': 'النسب', 'Numéro de téléphone': 'رقم الهاتف', 'Address': 'العنوان والمدينة', 'Adresse': 'العنوان والمدينة', 'Ville': 'المدينة', 'City': 'المدينة', 'اشتري الآن': 'اشتري الآن'},
-    fr: {'Prénom': 'Prénom', 'Nom': 'Nom', 'Numéro de téléphone': 'Numéro de téléphone', 'Address': 'Adresse et ville', 'Adresse': 'Adresse et ville', 'Ville': 'Ville', 'City': 'Ville', 'اشتري الآن': 'Acheter maintenant'}
+    ar: {'Prénom': 'الاسم', 'Nom': 'النسب', 'Numéro de téléphone': 'رقم الهاتف', 'Address': 'العنوان والمدينة', 'Adresse': 'العنوان والمدينة', 'Ville': 'المدينة', 'City': 'المدينة', 'اشتري الآن': 'اشتري الآن', 'الاسم الكامل': 'الاسم الكامل', 'المدينة': 'المدينة', 'العنوان': 'العنوان', 'رقم الهاتف': 'رقم الهاتف', 'Téléphone': 'رقم الهاتف', 'Region': 'العنوان', 'Nom complet': 'الاسم الكامل'},
+    fr: {'Prénom': 'Prénom', 'Nom': 'Nom', 'Numéro de téléphone': 'Numéro de téléphone', 'Address': 'Adresse et ville', 'Adresse': 'Adresse et ville', 'Ville': 'Ville', 'City': 'Ville', 'اشتري الآن': 'Acheter maintenant', 'الاسم الكامل': 'Nom complet', 'المدينة': 'Ville', 'العنوان': 'Adresse', 'رقم الهاتف': 'Numéro de téléphone', 'Téléphone': 'Numéro de téléphone', 'Region': 'Adresse', 'Nom complet': 'Nom complet'}
   };
   function relabel() {
     var box = document.querySelector('.fmb-yc');
