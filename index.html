@@ -138,8 +138,8 @@ summary::after{content:"+";font-size:22px;line-height:1;color:var(--rose)}
 details[open] summary::after{content:"−"}
 details p,details ul{margin:10px 0 0;color:var(--mute)}
 
-.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:760px}
-@media(max-width:560px){.vids{gap:12px}}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:960px}
+@media(max-width:560px){.vids{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.vids .vid:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 6px)}}
 .vid video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000}
 .vid b{display:block;margin-top:8px}
 
@@ -286,10 +286,8 @@ footer a{display:block;text-decoration:none;padding:4px 0}
   <h2 class="two"><span data-t="vhx"></span> <em data-t="vh2"></em></h2>
   <p class="lead" data-t="vlead"></p>
   <div class="vids">
-    <div class="vid"><video src="media/demo.mp4" poster="media/demo.jpg" controls playsinline preload="metadata"></video><b data-t="v1"></b></div>
     <div class="vid"><video src="media/tuto.mp4" poster="media/tuto.jpg" controls muted playsinline preload="metadata"></video><b data-t="v2"></b></div>
     <div class="vid"><video src="media/coiffure.mp4" poster="media/coiffure.jpg" controls playsinline preload="none"></video><b data-t="v3"></b></div>
-    <div class="vid"><video src="media/promo2.mp4" poster="media/promo2.jpg" controls playsinline preload="none"></video><b data-t="v4"></b></div>
     <div class="vid"><video src="media/promo1.mp4" poster="media/promo1.jpg" controls playsinline preload="none"></video><b data-t="v5"></b></div>
   </div>
 </section>
