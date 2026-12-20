@@ -7,14 +7,14 @@
 
 
   var TR = {
-    ar: {'Prénom': 'الاسم الكامل', 'Nom': 'النسب', 'Numéro de téléphone': 'رقم الهاتف', 'Address': 'العنوان', 'Adresse': 'العنوان', 'Ville': 'المدينة', 'City': 'المدينة', 'اشتري الآن': 'اشتري الآن', 'الاسم الكامل': 'الاسم الكامل', 'المدينة': 'المدينة', 'العنوان': 'العنوان', 'رقم الهاتف': 'رقم الهاتف', 'Téléphone': 'رقم الهاتف', 'Region': 'العنوان', 'Nom complet': 'الاسم الكامل'},
-    fr: {'Prénom': 'Nom complet', 'Nom': 'Nom', 'Numéro de téléphone': 'Numéro de téléphone', 'Address': 'Adresse', 'Adresse': 'Adresse', 'Ville': 'Ville', 'City': 'Ville', 'اشتري الآن': 'Acheter maintenant', 'الاسم الكامل': 'Nom complet', 'المدينة': 'Ville', 'العنوان': 'Adresse', 'رقم الهاتف': 'Numéro de téléphone', 'Téléphone': 'Numéro de téléphone', 'Region': 'Adresse', 'Nom complet': 'Nom complet'}
+    ar: {'الإسم الكامل': 'الاسم الكامل', 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار': 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار', 'Prénom': 'الاسم الكامل', 'Nom': 'النسب', 'Numéro de téléphone': 'رقم الهاتف', 'Address': 'العنوان', 'Adresse': 'العنوان', 'Ville': 'المدينة', 'City': 'المدينة', 'اشتري الآن': 'اشتري الآن', 'الاسم الكامل': 'الاسم الكامل', 'المدينة': 'المدينة', 'العنوان': 'العنوان', 'رقم الهاتف': 'رقم الهاتف', 'Téléphone': 'رقم الهاتف', 'Region': 'العنوان', 'Nom complet': 'الاسم الكامل'},
+    fr: {'الإسم الكامل': 'Nom complet', 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار': 'Paiement à la livraison 💵 · Livraison à domicile', 'Prénom': 'Nom complet', 'Nom': 'Nom', 'Numéro de téléphone': 'Numéro de téléphone', 'Address': 'Adresse', 'Adresse': 'Adresse', 'Ville': 'Ville', 'City': 'Ville', 'اشتري الآن': 'Acheter maintenant', 'الاسم الكامل': 'Nom complet', 'المدينة': 'Ville', 'العنوان': 'Adresse', 'رقم الهاتف': 'Numéro de téléphone', 'Téléphone': 'Numéro de téléphone', 'Region': 'Adresse', 'Nom complet': 'Nom complet'}
   };
   function relabel() {
     var box = document.querySelector('.fmb-yc');
     if (!box) return;
     var t = TR[document.documentElement.lang === 'fr' ? 'fr' : 'ar'];
-    box.querySelectorAll('label, span, p, div, button, a').forEach(function (e) {
+    box.querySelectorAll('label, span, p, div, button, a, strong').forEach(function (e) {
       if (e.children.length) return;
       var o = e.getAttribute('data-fmb-o') || e.textContent.trim();
       if (t[o] === undefined) return;
