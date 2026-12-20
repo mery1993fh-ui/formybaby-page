@@ -41,7 +41,7 @@ def scope(css):
         i = k
     return '\n'.join(res)
 
-style = re.search(r'<style>(.*?)</style>', src, re.S).group(1)
+style = re.sub(r'/\*.*?\*/', '', re.search(r'<style>(.*?)</style>', src, re.S).group(1), flags=re.S)
 body = re.search(r'<body>(.*?)<script>', src, re.S).group(1)
 script = re.search(r'<script>(.*?)</script>', src, re.S).group(1)
 css = scope(style) + '\n#fmb{color-scheme:light;position:relative;text-align:start}\n'
