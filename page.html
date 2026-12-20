@@ -557,4 +557,11 @@ $('order').addEventListener('submit', e => e.preventDefault());
 (()=>{if(!('IntersectionObserver' in window))return;const R=document.getElementById('fmb')||document;const els=R.querySelectorAll('h2,.eye,.lead,.promo');document.documentElement.classList.add('anim');if(R!==document)R.classList.add('anim');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
 els.forEach(el=>{if(!el.classList.contains('promo'))el.classList.add('rv');const sib=el.parentElement?[...el.parentElement.children].filter(c=>c.matches('h2,.eye,.lead')):[];const k=sib.indexOf(el);if(k>0)el.style.transitionDelay=(k*0.12)+'s';io.observe(el)});})();
+
+(()=>{const R=document.getElementById('fmb')||document;const vs=[...R.querySelectorAll('.vids video')];if(!vs.length||!('IntersectionObserver' in window))return;
+vs.forEach(v=>{v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.preload='metadata';v._auto=true;
+v.addEventListener('pause',()=>{if(!v._sys&&v._vis)v._auto=false});
+v.addEventListener('volumechange',()=>{if(!v.muted)vs.forEach(o=>{if(o!==v&&!o.paused){o._sys=1;o.pause();o._sys=0;o._auto=false}})})});
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;v._vis=e.isIntersecting;if(e.isIntersecting){if(v._auto&&v.paused)v.play().catch(()=>{})}else if(!v.paused){v._sys=1;v.pause();v._sys=0}}),{threshold:.5});
+vs.forEach(v=>io.observe(v));})();
 </script>
