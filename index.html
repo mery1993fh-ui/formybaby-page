@@ -218,9 +218,9 @@ footer a{display:block;text-decoration:none;padding:4px 0}
 .cod span{font-size:30px}.cod b{display:block;color:#16733d;font-size:20px;font-weight:900}.cod small{color:#2b4a36;font-weight:700;font-size:14px}
 
 /* Animations douces */
-html.anim .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
-html.anim .rv.eye{transform:translateY(14px) scale(.92)}
-html.anim .rv.in{opacity:1;transform:none}
+html.anim .rv{opacity:0;transform:translateY(42px);filter:blur(3px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1),filter .9s ease}
+html.anim .rv.eye{transform:translateY(18px) scale(.85)}
+html.anim .rv.in{opacity:1;transform:none;filter:none}
 .price strong{display:inline-block;transform-origin:center;animation:prixPop 3s ease-in-out 1s infinite}
 @keyframes prixPop{0%,62%,100%{transform:scale(1);text-shadow:none}72%{transform:scale(1.18);text-shadow:0 0 18px rgba(178,58,107,.35)}80%{transform:scale(.97)}88%{transform:scale(1.08)}94%{transform:scale(1)}}
 .save{display:inline-block;animation:saveTilt 3s ease-in-out 1s infinite}
@@ -300,8 +300,8 @@ html.anim .rv.in{opacity:1;transform:none}
   <p class="lead" data-t="vlead"></p>
   <div class="vids">
     <div class="vid"><video src="media/tuto-v2.mp4" poster="media/tuto.jpg" controls muted playsinline preload="metadata"></video><b data-t="v2"></b></div>
-    <div class="vid"><video src="media/coiffure-v2.mp4" poster="media/coiffure.jpg" controls playsinline preload="none"></video><b data-t="v3"></b></div>
-    <div class="vid"><video src="media/promo1-v2.mp4" poster="media/promo1.jpg" controls playsinline preload="none"></video><b data-t="v5"></b></div>
+    <div class="vid"><video src="media/coiffure.mp4" poster="media/coiffure.jpg" controls playsinline preload="none"></video><b data-t="v3"></b></div>
+    <div class="vid"><video src="media/promo1.mp4" poster="media/promo1.jpg" controls playsinline preload="none"></video><b data-t="v5"></b></div>
   </div>
 </section>
 
@@ -563,9 +563,9 @@ $('send').addEventListener('click', e => {
 $('order').addEventListener('submit', e => e.preventDefault());
 }
 
-(()=>{if(!('IntersectionObserver' in window))return;const R=document.getElementById('fmb')||document;const els=R.querySelectorAll('h2,.eye,.lead,.promo');document.documentElement.classList.add('anim');if(R!==document)R.classList.add('anim');
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-els.forEach(el=>{if(!el.classList.contains('promo'))el.classList.add('rv');const sib=el.parentElement?[...el.parentElement.children].filter(c=>c.matches('h2,.eye,.lead')):[];const k=sib.indexOf(el);if(k>0)el.style.transitionDelay=(k*0.12)+'s';io.observe(el)});})();
+(()=>{if(!('IntersectionObserver' in window))return;const R=document.getElementById('fmb')||document;const els=R.querySelectorAll('h2,h3,.eye,.lead,.promo,.vid b,figcaption');document.documentElement.classList.add('anim');if(R!==document)R.classList.add('anim');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -14% 0px'});
+els.forEach(el=>{if(!el.classList.contains('promo'))el.classList.add('rv');const sib=el.parentElement?[...el.parentElement.children].filter(c=>c.matches('h2,h3,.eye,.lead')):[];const k=sib.indexOf(el);if(k>0)el.style.transitionDelay=(k*0.12)+'s';io.observe(el)});})();
 
 (()=>{const R=document.getElementById('fmb')||document;const vs=[...R.querySelectorAll('.vids video')];if(!vs.length||!('IntersectionObserver' in window))return;
 vs.forEach(v=>{v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.preload='metadata';v._auto=true;

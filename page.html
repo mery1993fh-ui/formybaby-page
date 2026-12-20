@@ -63,8 +63,8 @@
 #fmb .price s{color:var(--mute);font-size:22px}
 #fmb .save{background:var(--rosebg);color:var(--on);border-radius:99px;padding:3px 12px;font-weight:800;font-size:14px}
 #fmb .promo{margin:-6px 0 14px;font-weight:800;color:var(--wa)}
-#fmb[lang=ar] body{font-family:Cairo,Nunito,system-ui,sans-serif}
-#fmb[lang=ar] h1,#fmb[lang=ar] h2,#fmb[lang=ar] h3,#fmb[lang=ar] .fig strong{font-family:Cairo,system-ui,sans-serif;font-weight:800;line-height:1.25}
+html[lang=ar] #fmb{font-family:Cairo,Nunito,system-ui,sans-serif}
+html[lang=ar] #fmb h1,html[lang=ar] #fmb h2,html[lang=ar] #fmb h3,html[lang=ar] #fmb .fig strong{font-family:Cairo,system-ui,sans-serif;font-weight:800;line-height:1.25}
 #fmb .slides,#fmb .thumbs{direction:ltr}
 #fmb #price,#fmb #old,#fmb #save,#fmb #total span,#fmb .fig strong,#fmb #total{unicode-bidi:isolate}
 #fmb #price,#fmb #old,#fmb #save,#fmb .fig strong{direction:ltr}
@@ -205,9 +205,9 @@
 #fmb .cod b{display:block;color:#16733d;font-size:20px;font-weight:900}
 #fmb .cod small{color:#2b4a36;font-weight:700;font-size:14px}
 #fmb /* Animations douces */
-html.anim .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
-#fmb.anim .rv.eye{transform:translateY(14px) scale(.92)}
-#fmb.anim .rv.in{opacity:1;transform:none}
+html.anim .rv{opacity:0;transform:translateY(42px);filter:blur(3px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1),filter .9s ease}
+#fmb.anim .rv.eye{transform:translateY(18px) scale(.85)}
+#fmb.anim .rv.in{opacity:1;transform:none;filter:none}
 #fmb .price strong{display:inline-block;transform-origin:center;animation:prixPop 3s ease-in-out 1s infinite}
 @keyframes prixPop{0%,62%,100%{transform:scale(1);text-shadow:none}72%{transform:scale(1.18);text-shadow:0 0 18px rgba(178,58,107,.35)}80%{transform:scale(.97)}88%{transform:scale(1.08)}94%{transform:scale(1)}}
 #fmb .save{display:inline-block;animation:saveTilt 3s ease-in-out 1s infinite}
@@ -290,8 +290,8 @@ html.anim .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,t
   <p class="lead" data-t="vlead"></p>
   <div class="vids">
     <div class="vid"><video src="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/tuto-v2.mp4" poster="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/tuto.jpg" controls muted playsinline preload="metadata"></video><b data-t="v2"></b></div>
-    <div class="vid"><video src="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/coiffure-v2.mp4" poster="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/coiffure.jpg" controls playsinline preload="none"></video><b data-t="v3"></b></div>
-    <div class="vid"><video src="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/promo1-v2.mp4" poster="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/promo1.jpg" controls playsinline preload="none"></video><b data-t="v5"></b></div>
+    <div class="vid"><video src="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/coiffure.mp4" poster="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/coiffure.jpg" controls playsinline preload="none"></video><b data-t="v3"></b></div>
+    <div class="vid"><video src="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/promo1.mp4" poster="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/promo1.jpg" controls playsinline preload="none"></video><b data-t="v5"></b></div>
   </div>
 </section>
 
@@ -554,9 +554,9 @@ $('send').addEventListener('click', e => {
 $('order').addEventListener('submit', e => e.preventDefault());
 }
 
-(()=>{if(!('IntersectionObserver' in window))return;const R=document.getElementById('fmb')||document;const els=R.querySelectorAll('h2,.eye,.lead,.promo');document.documentElement.classList.add('anim');if(R!==document)R.classList.add('anim');
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-els.forEach(el=>{if(!el.classList.contains('promo'))el.classList.add('rv');const sib=el.parentElement?[...el.parentElement.children].filter(c=>c.matches('h2,.eye,.lead')):[];const k=sib.indexOf(el);if(k>0)el.style.transitionDelay=(k*0.12)+'s';io.observe(el)});})();
+(()=>{if(!('IntersectionObserver' in window))return;const R=document.getElementById('fmb')||document;const els=R.querySelectorAll('h2,h3,.eye,.lead,.promo,.vid b,figcaption');document.documentElement.classList.add('anim');if(R!==document)R.classList.add('anim');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -14% 0px'});
+els.forEach(el=>{if(!el.classList.contains('promo'))el.classList.add('rv');const sib=el.parentElement?[...el.parentElement.children].filter(c=>c.matches('h2,h3,.eye,.lead')):[];const k=sib.indexOf(el);if(k>0)el.style.transitionDelay=(k*0.12)+'s';io.observe(el)});})();
 
 (()=>{const R=document.getElementById('fmb')||document;const vs=[...R.querySelectorAll('.vids video')];if(!vs.length||!('IntersectionObserver' in window))return;
 vs.forEach(v=>{v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.preload='metadata';v._auto=true;

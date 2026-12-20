@@ -9,6 +9,10 @@ def scope_sel(sel):
     for s in sel.split(','):
         s = s.strip()
         if not s: continue
+        m = re.match(r'^html((?:\[[^\]]*\])+)\s*(.*)$', s)
+        if m:
+            rest = re.sub(r'^body(?=[\s\[:.>]|$)', '', m.group(2)).strip()
+            out.append('html' + m.group(1) + ' #fmb' + (' ' + rest if rest else '')); continue
         s2 = re.sub(r'^(:root|html|body)(?=[\s\[:.>]|$)', '#fmb', s)
         if s2 != s: out.append(s2); continue
         out.append('#fmb ' + s)
