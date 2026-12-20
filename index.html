@@ -567,7 +567,7 @@ $('order').addEventListener('submit', e => e.preventDefault());
 
 (()=>{if(!('IntersectionObserver' in window))return;const R=document.getElementById('fmb')||document;const els=R.querySelectorAll('h2,h3,.eye,.lead,.promo,.vid b,figcaption,.step');document.documentElement.classList.add('anim');if(R!==document)R.classList.add('anim');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -14% 0px'});
-els.forEach(el=>{if(!el.classList.contains('promo'))el.classList.add('rv');const sib=el.parentElement?[...el.parentElement.children].filter(c=>c.matches('h2,h3,.eye,.lead,.step')):[];const k=sib.indexOf(el);if(k>0)el.style.transitionDelay=(k*0.12)+'s';io.observe(el)});})();
+els.forEach(el=>{if(el.closest('form,.fmb-yc'))return;if(!el.classList.contains('promo'))el.classList.add('rv');const sib=el.parentElement?[...el.parentElement.children].filter(c=>c.matches('h2,h3,.eye,.lead,.step')):[];const k=sib.indexOf(el);if(k>0)el.style.transitionDelay=(k*0.12)+'s';io.observe(el)});})();
 
 (()=>{const R=document.getElementById('fmb')||document;const vs=[...R.querySelectorAll('.vids video')];if(!vs.length||!('IntersectionObserver' in window))return;
 vs.forEach(v=>{v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.preload='metadata';v._auto=true;

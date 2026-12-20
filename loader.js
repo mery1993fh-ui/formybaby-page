@@ -55,7 +55,7 @@
     var box = document.createElement('div');
     box.className = 'fmb-yc';
     var h = old.querySelector('h3');
-    if (h) box.appendChild(h.cloneNode(true));
+    if (h) { var hc = h.cloneNode(true); hc.classList.remove('rv'); hc.style.transitionDelay = ''; box.appendChild(hc); }
     box.appendChild(sec);
     old.parentNode.insertBefore(box, old);
     old.id = 'order-wa';
