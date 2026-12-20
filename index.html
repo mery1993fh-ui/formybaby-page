@@ -36,7 +36,9 @@ button,input,select,textarea{font:inherit}
 :focus-visible{outline:3px solid var(--rose);outline-offset:2px}
 
 .tick{direction:ltr;background:var(--soft);overflow:hidden;white-space:nowrap;font-weight:700;font-size:14px;color:var(--rose)}
-.tick span{display:inline-block;padding:9px 0;animation:slide 60s linear infinite}
+.tick span{display:inline-block;padding:9px 0;animation:slide 90s linear infinite}
+.tick i{font-style:normal;display:inline-block;padding:0 38px;position:relative;unicode-bidi:isolate}
+.tick i::after{content:'✦';position:absolute;right:-7px;top:50%;transform:translateY(-50%);font-size:11px;opacity:.55}
 @keyframes slide{to{transform:translateX(-50%)}}
 .ann{background:var(--rosebg);color:var(--on);text-align:center;padding:10px 16px;font-size:15px}
 
@@ -499,7 +501,9 @@ const render = lang => {
   document.querySelectorAll('[data-t]').forEach(e => e.innerHTML = L[e.dataset.t]);
   document.querySelectorAll('[data-ph]').forEach(e => e.placeholder = L[e.dataset.ph]);
   $('lang').textContent = L.lang;
-  $('tick').textContent = Array(16).fill(L.tick).join('');
+  const tk = $('tick'); tk.textContent = '';
+  const tItems = L.tick.split('·').map(t => t.trim()).filter(Boolean);
+  for (let k = 0; k < 16; k++) for (const t of tItems) { const e = document.createElement('i'); e.dir = 'auto'; e.textContent = t; tk.appendChild(e); }
   for (const id of ['waTop','waFoot','waBand','waFab']) $(id).href = waLink(L.waq);
   $('chips').innerHTML = L.chips.map(c => '<span>' + c + '</span>').join('');
   $('cards').innerHTML = L.cards.map(c => '<div><b>' + c[0] + '</b><p>' + c[1] + '</p></div>').join('');
