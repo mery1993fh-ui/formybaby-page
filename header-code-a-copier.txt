@@ -1,0 +1,62 @@
+<link rel="icon" type="image/png" href="https://raw.githubusercontent.com/mery1993fh-ui/formybaby-page/main/media/favicon.png">
+<link rel="apple-touch-icon" href="https://raw.githubusercontent.com/mery1993fh-ui/formybaby-page/main/media/favicon.png">
+<meta property="og:image" content="https://raw.githubusercontent.com/mery1993fh-ui/formybaby-page/main/media/og5.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/mery1993fh-ui/formybaby-page/main/media/og5.jpg">
+<!-- TikTok Pixel (For MyBaby 2026) -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+  ttq.load('DCLDDC3C77UCBMRL3ICG');
+  ttq.page();
+}(window, document, 'ttq');
+(function(){
+var T=window.ttq,P=location.pathname.replace(/\/+$/,''),S=window.sessionStorage;
+var C={contents:[{content_id:'echarpe-de-portage',content_name:'Echarpe de portage',content_type:'product',quantity:1,price:169}],content_type:'product',value:169,currency:'MAD'};
+function ph(v){var d=(v||'').replace(/\D/g,'');if(/^212[5-7]\d{8}$/.test(d))return '+'+d;if(/^0[5-7]\d{8}$/.test(d))return '+212'+d.slice(1);if(/^[5-7]\d{8}$/.test(d))return '+212'+d;return ''}
+if(P==='/pages/echarpe-de-portage'){
+ T.track('ViewContent',C);
+ var ic=0;
+ document.addEventListener('input',function(e){var x=e.target;if(!x||!x.closest||!x.closest('form'))return;
+  if(!ic){ic=1;T.track('InitiateCheckout',C)}
+  var n=ph(x.value);if(n){try{S.setItem('fmb-ph',n)}catch(_){}}},true);
+}
+if(/thank/.test(P)){
+ var k='fmb-tt-'+location.pathname+location.search;
+ try{if(S.getItem(k))return;S.setItem(k,'1')}catch(_){}
+ var n='';try{n=S.getItem('fmb-ph')||''}catch(_){}
+ if(n)T.identify({phone_number:n});
+ T.track('PlaceAnOrder',C);
+ T.track('Purchase',C);
+}
+})();
+</script>
+<script>
+(function(){
+var p=location.pathname.replace(/\/+$/,'')||'/';
+var L='/pages/echarpe-de-portage';
+if(p===L||/\/preview$/.test(p)){var w0=document.createElement('style');w0.textContent='html.fmb-wait,html.fmb-wait body{background:#fbeef3}html.fmb-wait body>*{visibility:hidden}html.fmb-wait body>#fmb{visibility:visible}';document.head.appendChild(w0);document.documentElement.classList.add('fmb-wait');setTimeout(function(){document.documentElement.classList.remove('fmb-wait')},10000);return}
+if(p==='/'||/^\/(collections|products|search|pages)(\/|$)/.test(p)){location.replace(L+location.search);return}
+if(!/thank/.test(p))return;
+var css=document.createElement('style');
+css.textContent='#fmb-ty{position:fixed;inset:0;z-index:2147483647;background:#fbeef3;display:flex;align-items:center;justify-content:center;padding:20px;font-family:Cairo,Tahoma,Arial,sans-serif;direction:rtl;text-align:center;overflow:auto}#fmb-ty .b{background:#fff;border-radius:24px;padding:30px 22px;max-width:440px;width:100%;box-shadow:0 10px 30px rgba(178,58,107,.15)}#fmb-ty img{width:96px;margin:0 auto 10px;display:block}#fmb-ty h1{color:#b23a6b;font-size:26px;margin:0 0 12px;font-weight:800}#fmb-ty p{color:#2b1a24;font-size:17px;line-height:1.7;margin:0 0 6px}#fmb-ty a{display:block;margin-top:14px;padding:14px;border-radius:14px;font-weight:800;text-decoration:none;font-size:17px}#fmb-ty .g{background:#1f9d55;color:#fff}#fmb-ty .r{background:#fff;color:#b23a6b;border:1.5px solid #b23a6b}';
+document.head.appendChild(css);
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function show(){
+if(document.getElementById('fmb-ty'))return;
+var d=el('div');d.id='fmb-ty';var b=el('div','b');
+var i=el('img');i.src='https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/logo.png';i.alt='For MyBaby';b.appendChild(i);
+b.appendChild(el('h1','','شكراً على الطلبية ديالك 💛'));
+b.appendChild(el('p','','الطلبية ديالك توصلات ✅'));
+b.appendChild(el('p','','الدفع عند الاستلام 💵'));
+var w=el('a','g','عندك سؤال؟ كلمينا فالواتساب');w.href='https://wa.me/212694837572';b.appendChild(w);
+var r=el('a','r','رجوع للصفحة');r.href=L;b.appendChild(r);
+d.appendChild(b);document.body.appendChild(d);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+})();
+</script>
