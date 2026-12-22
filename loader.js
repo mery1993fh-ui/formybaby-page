@@ -7,10 +7,21 @@
 
 
   var TR = {
-    ar: {'الإسم الكامل': 'الاسم الكامل', 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار': 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار', 'Prénom': 'الاسم الكامل', 'Nom': 'النسب', 'Numéro de téléphone': 'رقم الهاتف', 'Address': 'العنوان', 'Adresse': 'العنوان', 'Ville': 'المدينة', 'City': 'المدينة', 'اشتري الآن': 'اشتري الآن', 'الاسم الكامل': 'الاسم الكامل', 'المدينة': 'المدينة', 'العنوان': 'العنوان', 'رقم الهاتف': 'رقم الهاتف', 'Téléphone': 'رقم الهاتف', 'Region': 'العنوان', 'Nom complet': 'الاسم الكامل'},
+    ar: {'Veuillez vérifier vos informations': 'عافاك تأكدي من المعلومات اللي كتبتي 👆', 'Veuillez saisir votre prénom': 'عافاك كتبي الاسم ديالك', 'Veuillez saisir votre numéro de téléphone': 'عافاك كتبي رقم الهاتف', 'Veuillez sélectionner votre région': 'عافاك كتبي العنوان', 'Veuillez saisir votre ville': 'عافاك كتبي المدينة', 'الإسم الكامل': 'الاسم الكامل', 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار': 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار', 'Prénom': 'الاسم الكامل', 'Nom': 'النسب', 'Numéro de téléphone': 'رقم الهاتف', 'Address': 'العنوان', 'Adresse': 'العنوان', 'Ville': 'المدينة', 'City': 'المدينة', 'اشتري الآن': 'اشتري الآن', 'الاسم الكامل': 'الاسم الكامل', 'المدينة': 'المدينة', 'العنوان': 'العنوان', 'رقم الهاتف': 'رقم الهاتف', 'Téléphone': 'رقم الهاتف', 'Region': 'العنوان', 'Nom complet': 'الاسم الكامل'},
     fr: {'الإسم الكامل': 'Nom complet', 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار': 'Paiement à la livraison 💵 · Livraison à domicile', 'Prénom': 'Nom complet', 'Nom': 'Nom', 'Numéro de téléphone': 'Numéro de téléphone', 'Address': 'Adresse', 'Adresse': 'Adresse', 'Ville': 'Ville', 'City': 'Ville', 'اشتري الآن': 'Acheter maintenant', 'الاسم الكامل': 'Nom complet', 'المدينة': 'Ville', 'العنوان': 'Adresse', 'رقم الهاتف': 'Numéro de téléphone', 'Téléphone': 'Numéro de téléphone', 'Region': 'Adresse', 'Nom complet': 'Nom complet'}
   };
+  function toast() {
+    var t = TR[document.documentElement.lang === 'fr' ? 'fr' : 'ar'];
+    document.querySelectorAll('.toast .alert-message p, .toast .alert-message').forEach(function (e) {
+      if (e.children.length) return;
+      var o = e.getAttribute('data-fmb-o') || e.textContent.trim();
+      if (t[o] === undefined) return;
+      e.setAttribute('data-fmb-o', o);
+      if (e.textContent !== t[o]) e.textContent = t[o];
+    });
+  }
   function relabel() {
+    toast();
     var box = document.querySelector('.fmb-yc');
     if (!box) return;
     var t = TR[document.documentElement.lang === 'fr' ? 'fr' : 'ar'];
@@ -31,6 +42,10 @@
     });
   }
   var CSS = [
+    '.toast{position:fixed!important;top:78px!important;bottom:auto!important;left:12px!important;right:12px!important;z-index:2147483000!important}',
+    '.toast .alert{border-radius:14px!important;box-shadow:0 8px 24px rgba(0,0,0,.18)!important;margin:0!important}',
+    '.toast .alert-message p{font-size:16px!important;font-weight:800!important;margin:0!important;font-family:Cairo,Tahoma,sans-serif!important}',
+    '.fmb-yc .validate-error{color:#c0262d!important;font-weight:700!important;font-size:14px!important}',
     '.fmb-yc{background:var(--soft);border:2px solid var(--line);border-radius:22px;padding:20px 18px 18px;margin-top:8px;box-shadow:0 10px 28px rgba(178,58,107,.10)}',
     '.fmb-yc>h3{text-align:center;color:var(--rose);margin:0 0 6px}',
     '.fmb-yc section,.fmb-yc .inner-express-checkout-form,.fmb-yc .page-builder-express-checkout-wrapper,.fmb-yc .checkout,.fmb-yc .checkout .main,.fmb-yc #express-checkout-section,.fmb-yc .checkout-form,.fmb-yc .checkout-groups{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;max-width:none!important;width:100%!important}',
@@ -63,6 +78,15 @@
     box.id = 'order';
     relabel();
     new MutationObserver(relabel).observe(document.documentElement, {attributes: true, attributeFilter: ['lang']});
+    var busy = 0, mo = new MutationObserver(function () { if (busy) return; busy = 1; relabel(); setTimeout(function () { busy = 0; }, 50); });
+    mo.observe(box, {childList: true, subtree: true});
+    new MutationObserver(function (ms) {
+      var hit = ms.some(function (m) { return [].some.call(m.addedNodes, function (n) { return n.nodeType === 1 && (n.closest('.toast') || n.querySelector('.toast')); }); });
+      if (!hit) return;
+      toast();
+      var f = box.querySelector('.has-error');
+      if (f) f.scrollIntoView({behavior: 'smooth', block: 'center'});
+    }).observe(document.body, {childList: true, subtree: true});
     var k = 0, iv = setInterval(function () { relabel(); if (++k > 20) clearInterval(iv); }, 500);
   }
 
