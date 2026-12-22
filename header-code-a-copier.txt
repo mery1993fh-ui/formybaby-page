@@ -51,9 +51,9 @@ if(document.getElementById('fmb-ty'))return;
 var d=el('div');d.id='fmb-ty';var b=el('div','b');
 var i=el('img');i.src='https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/logo.png';i.alt='For MyBaby';b.appendChild(i);
 b.appendChild(el('h1','','شكراً على الطلبية ديالك 💛'));
-b.appendChild(el('p','','الطلبية ديالك توصلات ✅'));
+b.appendChild(el('p','','الطلبية ديالك دازت ✅'));
 b.appendChild(el('p','','الدفع عند الاستلام 💵'));
-var w=el('a','g','عندك سؤال؟ كلمينا فالواتساب');w.href='https://wa.me/212694837572';b.appendChild(w);
+var w=el('a','g','عندك سؤال؟ راسلينا فالواتساب');w.href='https://wa.me/212694837572';b.appendChild(w);
 var r=el('a','r','رجوع للصفحة');r.href=L;b.appendChild(r);
 d.appendChild(b);document.body.appendChild(d);
 }
