@@ -42,7 +42,8 @@
     });
   }
   var CSS = [
-    '.toast{position:fixed!important;top:78px!important;bottom:auto!important;left:12px!important;right:12px!important;z-index:2147483000!important}',
+    '.toast{display:none!important}',
+    '.toast.is-visible{display:block!important;position:fixed!important;top:78px!important;bottom:auto!important;left:12px!important;right:12px!important;transform:none!important;opacity:1!important;z-index:2147483000!important}',
     '.toast .alert{border-radius:14px!important;box-shadow:0 8px 24px rgba(0,0,0,.18)!important;margin:0!important}',
     '.toast .alert-message p{font-size:16px!important;font-weight:800!important;margin:0!important;font-family:Cairo,Tahoma,sans-serif!important}',
     '.fmb-yc .validate-error{color:#c0262d!important;font-weight:700!important;font-size:14px!important}',
