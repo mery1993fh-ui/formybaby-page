@@ -91,7 +91,24 @@
     var k = 0, iv = setInterval(function () { relabel(); if (++k > 20) clearInterval(iv); }, 500);
   }
 
-  fetch(BASE + 'page.html?v=' + Date.now()).then(function (r) { return r.text(); }).then(function (html) {
+  // Try GitHub first, then the jsDelivr copy, then GitHub once more, each with a 5 s limit,
+  // so a slow or failed request doesn't leave the plain YouCan form on screen.
+  var CDN = 'https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/';
+  function get1(u) {
+    var ctl = window.AbortController ? new AbortController() : null;
+    var tm = ctl ? setTimeout(function () { ctl.abort(); }, 5000) : 0;
+    return fetch(u, ctl ? {signal: ctl.signal} : undefined).then(function (r) {
+      clearTimeout(tm);
+      if (!r.ok) throw new Error('http ' + r.status);
+      return r.text();
+    }, function (e) { clearTimeout(tm); throw e; });
+  }
+  function getPage() {
+    var urls = [BASE + 'page.html?v=' + Date.now(), CDN + 'page.html', BASE + 'page.html?r=' + Date.now()];
+    return urls.reduce(function (p, u) { return p.catch(function () { return get1(u); }); }, Promise.reject());
+  }
+
+  getPage().then(function (html) {
     var tmp = document.createElement('div');
     tmp.innerHTML = html;
     var l = document.createElement('link');
