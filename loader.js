@@ -25,9 +25,9 @@
   // WhatsApp with her details, so she isn't left guessing and doesn't order twice.
   var SLOW = 15000, WA = 'https://wa.me/212694837572?text=';
   var SLOWTXT = {
-    ar: {p: 'الكونيكسيون ضعيفة وباقي ما وصلناش التأكيد. ما تعاوديش الطلب، صيفطي لينا المعلومات ديالك فالواتساب ونأكدو ليك 💛', b: 'أكدي الطلبية فالواتساب',
+    ar: {p: 'الكونيكسيون ضعيفة. ما تعاوديش الطلب، أكديه معانا فالواتساب 💛', b: 'أكدي الطلبية فالواتساب',
       m: 'السلام، درت طلبية ديال إيشارب دو بورتاج فالموقع وما بانش ليا التأكيد. عافاكم تأكدو ليا واش وصلاتكم:', f: ['الإسم', 'رقم الهاتف', 'العنوان', 'المدينة']},
-    fr: {p: 'La connexion est lente et nous n’avons pas encore la confirmation. Ne recommencez pas la commande : envoyez-nous vos informations sur WhatsApp et nous vous confirmons 💛', b: 'Confirmer sur WhatsApp',
+    fr: {p: 'Connexion lente. Ne recommencez pas la commande, confirmez-la sur WhatsApp 💛', b: 'Confirmer sur WhatsApp',
       m: 'Bonjour, j’ai commandé l’écharpe de portage sur le site mais je n’ai pas vu la confirmation. Pouvez-vous vérifier si elle est bien arrivée ?', f: ['Nom', 'Téléphone', 'Adresse', 'Ville']}
   };
   function watchSlow(box) {
@@ -93,9 +93,9 @@
     '.fmb-yc .add-to-cart-section{margin-top:6px!important}',
     '.fmb-yc .fmb-buy,.fmb-yc .single-submit{width:100%;background:linear-gradient(180deg,#ffe07a,#f4b62a)!important;color:#3a2306!important;font-weight:800!important;font-size:20px!important;min-height:58px!important;border-radius:14px!important;border:0!important;box-shadow:0 6px 16px rgba(244,182,42,.35)!important;text-transform:none!important}',
     '.fmb-yc .fmb-buy *,.fmb-yc .single-submit *{color:#3a2306!important;font-weight:800!important;font-size:20px!important}',
-    '.fmb-slow{margin-top:14px;padding:14px;background:#fff;border:1.5px solid #1f9d55;border-radius:14px;text-align:center}',
-    '.fmb-slow p{margin:0 0 12px!important;font-size:16px!important;font-weight:700!important;line-height:1.7;color:var(--ink)!important}',
-    '.fmb-slow a{display:block;padding:14px;border-radius:14px;background:#1f7a45!important;color:#fff!important;font-weight:800;font-size:17px;text-decoration:none!important}'
+    '.fmb-slow{margin-top:10px;padding:10px 12px;background:#fff;border:1.5px solid #1f9d55;border-radius:14px;text-align:center}',
+    '.fmb-slow p{margin:0 0 8px!important;font-size:13px!important;font-weight:600!important;line-height:1.5!important;color:var(--ink)!important}',
+    '.fmb-slow a{display:block;padding:10px;border-radius:12px;background:#1f7a45!important;color:#fff!important;font-weight:800;font-size:14px!important;line-height:1.5;text-decoration:none!important}'
   ].join('');
 
   function done() { document.documentElement.classList.remove('fmb-wait'); }
