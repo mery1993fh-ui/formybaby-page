@@ -7,18 +7,50 @@
 
 
   var TR = {
-    ar: {'Veuillez vérifier vos informations': 'عافاك تأكدي من المعلومات اللي كتبتي 👇', 'Veuillez saisir votre prénom': 'عافاك كتبي الإسم ديالك', 'Veuillez saisir votre nom': 'عافاك كتبي النسب ديالك', 'Veuillez saisir votre nom de famille': 'عافاك كتبي النسب ديالك', 'Veuillez saisir votre numéro de téléphone': 'عافاك كتبي رقم الهاتف', 'Veuillez sélectionner votre région': 'عافاك كتبي العنوان', 'Veuillez saisir votre ville': 'عافاك كتبي المدينة', 'الإسم الكامل': 'الاسم الكامل', 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار': 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار', 'Prénom': 'الإسم', 'Nom': 'النسب', 'Nom de famille': 'النسب', 'الإسم': 'الإسم', 'النسب': 'النسب', 'E-mail': 'الإيميل (اختياري)', 'Email': 'الإيميل (اختياري)', 'الإيميل (اختياري)': 'الإيميل (اختياري)', 'Numéro de téléphone': 'رقم الهاتف', 'Address': 'العنوان', 'Adresse': 'العنوان', 'Ville': 'المدينة', 'City': 'المدينة', 'اشتري الآن': 'اشتري الآن', 'الاسم الكامل': 'الاسم الكامل', 'المدينة': 'المدينة', 'العنوان': 'العنوان', 'رقم الهاتف': 'رقم الهاتف', 'Téléphone': 'رقم الهاتف', 'Region': 'العنوان', 'Nom complet': 'الاسم الكامل'},
+    ar: {"Une erreur inattendue s'est produite, veuillez réessayer.": 'وقع مشكل فالكونيكسيون، عافاك عاودي المحاولة 🙏', 'Veuillez vérifier vos informations': 'عافاك تأكدي من المعلومات اللي كتبتي 👇', 'Veuillez saisir votre prénom': 'عافاك كتبي الإسم ديالك', 'Veuillez saisir votre nom': 'عافاك كتبي النسب ديالك', 'Veuillez saisir votre nom de famille': 'عافاك كتبي النسب ديالك', 'Veuillez saisir votre numéro de téléphone': 'عافاك كتبي رقم الهاتف', 'Veuillez sélectionner votre région': 'عافاك كتبي العنوان', 'Veuillez saisir votre ville': 'عافاك كتبي المدينة', 'الإسم الكامل': 'الاسم الكامل', 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار': 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار', 'Prénom': 'الإسم', 'Nom': 'النسب', 'Nom de famille': 'النسب', 'الإسم': 'الإسم', 'النسب': 'النسب', 'E-mail': 'الإيميل (اختياري)', 'Email': 'الإيميل (اختياري)', 'الإيميل (اختياري)': 'الإيميل (اختياري)', 'Numéro de téléphone': 'رقم الهاتف', 'Address': 'العنوان', 'Adresse': 'العنوان', 'Ville': 'المدينة', 'City': 'المدينة', 'اشتري الآن': 'اشتري الآن', 'الاسم الكامل': 'الاسم الكامل', 'المدينة': 'المدينة', 'العنوان': 'العنوان', 'رقم الهاتف': 'رقم الهاتف', 'Téléphone': 'رقم الهاتف', 'Region': 'العنوان', 'Nom complet': 'الاسم الكامل'},
     fr: {'الإسم الكامل': 'Nom complet', 'الدفع عند الاستلام 💵 والتوصيل حتى لباب الدار': 'Paiement à la livraison 💵 · Livraison à domicile', 'Prénom': 'Prénom', 'Nom': 'Nom', 'Nom de famille': 'Nom', 'الإسم': 'Prénom', 'النسب': 'Nom', 'E-mail': 'E-mail (facultatif)', 'Email': 'E-mail (facultatif)', 'الإيميل (اختياري)': 'E-mail (facultatif)', 'Numéro de téléphone': 'Numéro de téléphone', 'Address': 'Adresse', 'Adresse': 'Adresse', 'Ville': 'Ville', 'City': 'Ville', 'اشتري الآن': 'Acheter maintenant', 'الاسم الكامل': 'Nom complet', 'المدينة': 'Ville', 'العنوان': 'Adresse', 'رقم الهاتف': 'Numéro de téléphone', 'Téléphone': 'Numéro de téléphone', 'Region': 'Adresse', 'Nom complet': 'Nom complet'}
   };
   function toast() {
     var t = TR[document.documentElement.lang === 'fr' ? 'fr' : 'ar'];
     document.querySelectorAll('.toast .alert-message p, .toast .alert-message').forEach(function (e) {
       if (e.children.length) return;
-      var o = e.getAttribute('data-fmb-o') || e.textContent.trim();
-      if (t[o] === undefined) return;
+      var o = e.textContent.trim().replace(/\u2019/g, "'");
+      if (t[o] === undefined) o = e.getAttribute('data-fmb-o');
+      if (!o || t[o] === undefined) return;
       e.setAttribute('data-fmb-o', o);
       if (e.textContent !== t[o]) e.textContent = t[o];
     });
+  }
+  // YouCan waits for its server with no time limit. After SLOW ms of spinner, tell the customer and offer
+  // WhatsApp with her details, so she isn't left guessing and doesn't order twice.
+  var SLOW = 15000, WA = 'https://wa.me/212694837572?text=';
+  var SLOWTXT = {
+    ar: {p: 'الكونيكسيون ضعيفة وباقي ما وصلناش التأكيد. ما تعاوديش الطلب، صيفطي لينا المعلومات ديالك فالواتساب ونأكدو ليك 💛', b: 'أكدي الطلبية فالواتساب',
+      m: 'السلام، درت طلبية ديال إيشارب دو بورتاج فالموقع وما بانش ليا التأكيد. عافاكم تأكدو ليا واش وصلاتكم:', f: ['الإسم', 'رقم الهاتف', 'العنوان', 'المدينة']},
+    fr: {p: 'La connexion est lente et nous n’avons pas encore la confirmation. Ne recommencez pas la commande : envoyez-nous vos informations sur WhatsApp et nous vous confirmons 💛', b: 'Confirmer sur WhatsApp',
+      m: 'Bonjour, j’ai commandé l’écharpe de portage sur le site mais je n’ai pas vu la confirmation. Pouvez-vous vérifier si elle est bien arrivée ?', f: ['Nom', 'Téléphone', 'Adresse', 'Ville']}
+  };
+  function watchSlow(box) {
+    var timer = 0, note = null;
+    function val(n) { var i = box.querySelector('[name="' + n + '"]'); return i ? i.value.trim() : ''; }
+    function hide() { clearTimeout(timer); timer = 0; if (note) { note.remove(); note = null; } }
+    function show() {
+      var x = SLOWTXT[document.documentElement.lang === 'fr' ? 'fr' : 'ar'];
+      var v = [(val('first_name') + ' ' + val('last_name')).trim(), val('phone'), val('region'), val('city')];
+      note = document.createElement('div'); note.className = 'fmb-slow'; note.setAttribute('role', 'alert');
+      var p = document.createElement('p'); p.textContent = x.p;
+      var a = document.createElement('a'); a.textContent = x.b; a.target = '_blank'; a.rel = 'noopener';
+      a.href = WA + encodeURIComponent(x.m + '\n' + v.map(function (y, i) { return x.f[i] + ': ' + y; }).join('\n'));
+      note.appendChild(p); note.appendChild(a); box.appendChild(note);
+      note.scrollIntoView({behavior: 'smooth', block: 'center'});
+    }
+    function check() {
+      var on = !!box.querySelector('.single-submit.is-loading');
+      if (on && !timer) timer = setTimeout(show, SLOW);
+      else if (!on && timer) hide();
+    }
+    new MutationObserver(check).observe(box, {subtree: true, childList: true, attributes: true, attributeFilter: ['class']});
+    check();
   }
   function relabel() {
     toast();
@@ -59,8 +91,11 @@
     '.fmb-yc input{width:100%;min-height:50px!important;font-size:16px!important;border:1.5px solid var(--line)!important;border-radius:12px!important;padding:10px 14px!important;background:#fff!important;color:var(--ink)!important;box-shadow:none!important}',
     '.fmb-yc input:focus{border-color:var(--rose)!important;outline:0}',
     '.fmb-yc .add-to-cart-section{margin-top:6px!important}',
-    '.fmb-yc .fmb-buy{width:100%;background:linear-gradient(180deg,#ffe07a,#f4b62a)!important;color:#3a2306!important;font-weight:800!important;font-size:20px!important;min-height:58px!important;border-radius:14px!important;border:0!important;box-shadow:0 6px 16px rgba(244,182,42,.35)!important;text-transform:none!important}',
-    '.fmb-yc .fmb-buy *{color:#3a2306!important;font-weight:800!important;font-size:20px!important}'
+    '.fmb-yc .fmb-buy,.fmb-yc .single-submit{width:100%;background:linear-gradient(180deg,#ffe07a,#f4b62a)!important;color:#3a2306!important;font-weight:800!important;font-size:20px!important;min-height:58px!important;border-radius:14px!important;border:0!important;box-shadow:0 6px 16px rgba(244,182,42,.35)!important;text-transform:none!important}',
+    '.fmb-yc .fmb-buy *,.fmb-yc .single-submit *{color:#3a2306!important;font-weight:800!important;font-size:20px!important}',
+    '.fmb-slow{margin-top:14px;padding:14px;background:#fff;border:1.5px solid #1f9d55;border-radius:14px;text-align:center}',
+    '.fmb-slow p{margin:0 0 12px!important;font-size:16px!important;font-weight:700!important;line-height:1.7;color:var(--ink)!important}',
+    '.fmb-slow a{display:block;padding:14px;border-radius:14px;background:#1f7a45!important;color:#fff!important;font-weight:800;font-size:17px;text-decoration:none!important}'
   ].join('');
 
   function done() { document.documentElement.classList.remove('fmb-wait'); }
@@ -88,6 +123,7 @@
       var f = box.querySelector('.has-error');
       if (f) f.scrollIntoView({behavior: 'smooth', block: 'center'});
     }).observe(document.body, {childList: true, subtree: true});
+    watchSlow(box);
     var k = 0, iv = setInterval(function () { relabel(); if (++k > 20) clearInterval(iv); }, 500);
   }
 
