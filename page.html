@@ -502,7 +502,7 @@ const drawSlides = lang => {
   }).join('');
   sl.scrollLeft = c * sl.clientWidth;
 };
-$('thumbs').innerHTML = photos.map((p,i) => '<button type="button" data-i="' + i + '" aria-label="Photo ' + (i+1) + '"><img src="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/' + p + '.jpg" alt=""></button>').join('');
+$('thumbs').innerHTML = photos.map((p,i) => '<button type="button" data-i="' + i + '" aria-label="Photo ' + (i+1) + '"><img src="https://cdn.jsdelivr.net/gh/mery1993fh-ui/formybaby-page@main/media/th/' + p + '.jpg" alt=""></button>').join('');
 const sl = $('slides');
 const go = i => { const n = photos.length; i = (i + n) % n; sl.scrollTo({left: i * sl.clientWidth, behavior: 'smooth'}); };
 const cur = () => Math.round(sl.scrollLeft / sl.clientWidth);
